@@ -1,0 +1,30 @@
+{
+  "tasks": {
+    "piqa": {
+      "acc_percent": 77.04026115342764,
+      "stderr_percent": 0.9812682950815181
+    },
+    "winogrande": {
+      "acc_percent": 66.4561957379637,
+      "stderr_percent": 1.326957590485148
+    },
+    "hellaswag": {
+      "acc_percent": 53.44552877912766,
+      "stderr_percent": 0.4977919906875265
+    },
+    "arc_easy": {
+      "acc_percent": 77.81986531986533,
+      "stderr_percent": 0.8525022225214566
+    },
+    "arc_challenge": {
+      "acc_percent": 44.53924914675768,
+      "stderr_percent": 1.4523987638344071
+    },
+    "lambada_openai": {
+      "acc_percent": 67.63050650106734,
+      "stderr_percent": 0.6518555157810342
+    }
+  },
+  "mean_accuracy_percent": 64.48860110636822,
+  "seconds": 149.02853478305042
+}

@@ -1,0 +1,1192 @@
+{
+  "hessian_mode": "kfac",
+  "rotate": false,
+  "fp32_had": true,
+  "nsamples": 128,
+  "seqlen": 2048,
+  "seed": 0,
+  "calibration_token_sha256": "fef772dc18cc2b5bdf91c7e9ea7fe028af9000a22cd70389aebeaf57672ee263",
+  "elapsed_seconds": 83.3700576829724,
+  "peak_cuda_allocated_bytes": 34929771520,
+  "peak_cuda_reserved_bytes": 36224106496,
+  "gpu": "NVIDIA GH200 120GB",
+  "num_layers": 168,
+  "diag_stats": {
+    "model.layers.0.mlp.down_proj": {
+      "h_diag_mean": 0.0006159289623610675,
+      "h_diag_min": 5.1046492444584146e-05,
+      "g_diag_mean": 2.0318287330400864e-10,
+      "g_diag_min": 9.936731992787884e-11,
+      "count": 262144
+    },
+    "model.layers.0.mlp.gate_proj": {
+      "h_diag_mean": 0.0010576825588941574,
+      "h_diag_min": 5.2555498147865976e-11,
+      "g_diag_mean": 4.5781139296208195e-11,
+      "g_diag_min": 9.316869324649257e-12,
+      "count": 262144
+    },
+    "model.layers.0.mlp.up_proj": {
+      "h_diag_mean": 0.0010576825588941574,
+      "h_diag_min": 5.2555498147865976e-11,
+      "g_diag_mean": 5.7907258849132504e-11,
+      "g_diag_min": 2.1075708886431066e-11,
+      "count": 262144
+    },
+    "model.layers.0.self_attn.k_proj": {
+      "h_diag_mean": 0.0048397500067949295,
+      "h_diag_min": 2.3972663711901987e-06,
+      "g_diag_mean": 1.3543139699978557e-11,
+      "g_diag_min": 4.010111470317823e-15,
+      "count": 262144
+    },
+    "model.layers.0.self_attn.o_proj": {
+      "h_diag_mean": 0.000645663239993155,
+      "h_diag_min": 2.495749868103303e-06,
+      "g_diag_mean": 3.405761894725856e-09,
+      "g_diag_min": 5.703839067727756e-10,
+      "count": 262144
+    },
+    "model.layers.0.self_attn.q_proj": {
+      "h_diag_mean": 0.0048397500067949295,
+      "h_diag_min": 2.3972663711901987e-06,
+      "g_diag_mean": 4.48487080806359e-12,
+      "g_diag_min": 9.880876498946645e-16,
+      "count": 262144
+    },
+    "model.layers.0.self_attn.v_proj": {
+      "h_diag_mean": 0.0048397500067949295,
+      "h_diag_min": 2.3972663711901987e-06,
+      "g_diag_mean": 1.3085239558563444e-09,
+      "g_diag_min": 1.2842256771894434e-11,
+      "count": 262144
+    },
+    "model.layers.1.mlp.down_proj": {
+      "h_diag_mean": 0.03036479465663433,
+      "h_diag_min": 0.00036976378760300577,
+      "g_diag_mean": 8.12071382361168e-11,
+      "g_diag_min": 3.840567447399579e-11,
+      "count": 262144
+    },
+    "model.layers.1.mlp.gate_proj": {
+      "h_diag_mean": 0.001887100050225854,
+      "h_diag_min": 1.7429582044314884e-07,
+      "g_diag_mean": 2.433225149145457e-11,
+      "g_diag_min": 2.339924044456043e-12,
+      "count": 262144
+    },
+    "model.layers.1.mlp.up_proj": {
+      "h_diag_mean": 0.001887100050225854,
+      "h_diag_min": 1.7429582044314884e-07,
+      "g_diag_mean": 3.028442774333229e-11,
+      "g_diag_min": 1.6927695356550032e-11,
+      "count": 262144
+    },
+    "model.layers.1.self_attn.k_proj": {
+      "h_diag_mean": 0.014632020145654678,
+      "h_diag_min": 4.461163172209126e-08,
+      "g_diag_mean": 5.83678201257487e-12,
+      "g_diag_min": 3.054034889565793e-14,
+      "count": 262144
+    },
+    "model.layers.1.self_attn.o_proj": {
+      "h_diag_mean": 0.0029921638779342175,
+      "h_diag_min": 4.498983980738558e-05,
+      "g_diag_mean": 1.5045602264063263e-10,
+      "g_diag_min": 5.6466852027536873e-11,
+      "count": 262144
+    },
+    "model.layers.1.self_attn.q_proj": {
+      "h_diag_mean": 0.014632020145654678,
+      "h_diag_min": 4.461163172209126e-08,
+      "g_diag_mean": 5.586941066032525e-12,
+      "g_diag_min": 1.812760282594167e-14,
+      "count": 262144
+    },
+    "model.layers.1.self_attn.v_proj": {
+      "h_diag_mean": 0.014632020145654678,
+      "h_diag_min": 4.461163172209126e-08,
+      "g_diag_mean": 2.427662515458451e-10,
+      "g_diag_min": 4.507932221953226e-11,
+      "count": 262144
+    },
+    "model.layers.10.mlp.down_proj": {
+      "h_diag_mean": 0.014800917357206345,
+      "h_diag_min": 0.0030945022590458393,
+      "g_diag_mean": 5.050058895367249e-12,
+      "g_diag_min": 2.4345861698166216e-12,
+      "count": 262144
+    },
+    "model.layers.10.mlp.gate_proj": {
+      "h_diag_mean": 0.008695063181221485,
+      "h_diag_min": 5.3400563047034666e-05,
+      "g_diag_mean": 6.884100060833287e-12,
+      "g_diag_min": 8.131189677736822e-14,
+      "count": 262144
+    },
+    "model.layers.10.mlp.up_proj": {
+      "h_diag_mean": 0.008695063181221485,
+      "h_diag_min": 5.3400563047034666e-05,
+      "g_diag_mean": 8.837661505389782e-12,
+      "g_diag_min": 1.7337796779856585e-12,
+      "count": 262144
+    },
+    "model.layers.10.self_attn.k_proj": {
+      "h_diag_mean": 0.06055593863129616,
+      "h_diag_min": 0.007481862790882587,
+      "g_diag_mean": 2.035797225241609e-11,
+      "g_diag_min": 1.4297102998023226e-15,
+      "count": 262144
+    },
+    "model.layers.10.self_attn.o_proj": {
+      "h_diag_mean": 0.06449145078659058,
+      "h_diag_min": 0.00020365875388961285,
+      "g_diag_mean": 5.0646574607793315e-12,
+      "g_diag_min": 2.790504155872342e-12,
+      "count": 262144
+    },
+    "model.layers.10.self_attn.q_proj": {
+      "h_diag_mean": 0.06055593863129616,
+      "h_diag_min": 0.007481862790882587,
+      "g_diag_mean": 8.671698775719605e-12,
+      "g_diag_min": 8.705330293429236e-16,
+      "count": 262144
+    },
+    "model.layers.10.self_attn.v_proj": {
+      "h_diag_mean": 0.06055593863129616,
+      "h_diag_min": 0.007481862790882587,
+      "g_diag_mean": 7.959526093781477e-11,
+      "g_diag_min": 1.2887042127873727e-11,
+      "count": 262144
+    },
+    "model.layers.11.mlp.down_proj": {
+      "h_diag_mean": 0.014634627848863602,
+      "h_diag_min": 0.001820198493078351,
+      "g_diag_mean": 4.930812702585996e-12,
+      "g_diag_min": 2.1901148429537276e-12,
+      "count": 262144
+    },
+    "model.layers.11.mlp.gate_proj": {
+      "h_diag_mean": 0.008621458895504475,
+      "h_diag_min": 2.913971286488959e-07,
+      "g_diag_mean": 7.609076563275252e-12,
+      "g_diag_min": 2.591877992612346e-13,
+      "count": 262144
+    },
+    "model.layers.11.mlp.up_proj": {
+      "h_diag_mean": 0.008621458895504475,
+      "h_diag_min": 2.913971286488959e-07,
+      "g_diag_mean": 9.074975146350361e-12,
+      "g_diag_min": 7.166125874126517e-13,
+      "count": 262144
+    },
+    "model.layers.11.self_attn.k_proj": {
+      "h_diag_mean": 0.04753199219703674,
+      "h_diag_min": 0.008403223939239979,
+      "g_diag_mean": 1.613750626183741e-11,
+      "g_diag_min": 1.982316762995373e-13,
+      "count": 262144
+    },
+    "model.layers.11.self_attn.o_proj": {
+      "h_diag_mean": 0.07026182115077972,
+      "h_diag_min": 0.00817738939076662,
+      "g_diag_mean": 4.583367539667815e-12,
+      "g_diag_min": 2.5768679724758048e-12,
+      "count": 262144
+    },
+    "model.layers.11.self_attn.q_proj": {
+      "h_diag_mean": 0.04753199219703674,
+      "h_diag_min": 0.008403223939239979,
+      "g_diag_mean": 7.105650269567665e-12,
+      "g_diag_min": 5.0808139705031674e-14,
+      "count": 262144
+    },
+    "model.layers.11.self_attn.v_proj": {
+      "h_diag_mean": 0.04753199219703674,
+      "h_diag_min": 0.008403223939239979,
+      "g_diag_mean": 6.675059116556525e-11,
+      "g_diag_min": 9.525248645392281e-12,
+      "count": 262144
+    },
+    "model.layers.12.mlp.down_proj": {
+      "h_diag_mean": 0.016487156972289085,
+      "h_diag_min": 0.003941719885915518,
+      "g_diag_mean": 4.2980788199364905e-12,
+      "g_diag_min": 1.7981171022626863e-12,
+      "count": 262144
+    },
+    "model.layers.12.mlp.gate_proj": {
+      "h_diag_mean": 0.008765533566474915,
+      "h_diag_min": 3.992126039520372e-06,
+      "g_diag_mean": 6.258895745431259e-12,
+      "g_diag_min": 3.216156724619723e-13,
+      "count": 262144
+    },
+    "model.layers.12.mlp.up_proj": {
+      "h_diag_mean": 0.008765533566474915,
+      "h_diag_min": 3.992126039520372e-06,
+      "g_diag_mean": 8.260120018532824e-12,
+      "g_diag_min": 1.929803105510386e-12,
+      "count": 262144
+    },
+    "model.layers.12.self_attn.k_proj": {
+      "h_diag_mean": 0.05721738561987877,
+      "h_diag_min": 0.010662867687642574,
+      "g_diag_mean": 1.3267170348441049e-11,
+      "g_diag_min": 1.0059601806070018e-13,
+      "count": 262144
+    },
+    "model.layers.12.self_attn.o_proj": {
+      "h_diag_mean": 0.07982158660888672,
+      "h_diag_min": 0.003987825475633144,
+      "g_diag_mean": 4.107869426561717e-12,
+      "g_diag_min": 2.1135599780758296e-12,
+      "count": 262144
+    },
+    "model.layers.12.self_attn.q_proj": {
+      "h_diag_mean": 0.05721738561987877,
+      "h_diag_min": 0.010662867687642574,
+      "g_diag_mean": 5.5798464806966486e-12,
+      "g_diag_min": 7.090771654734429e-14,
+      "count": 262144
+    },
+    "model.layers.12.self_attn.v_proj": {
+      "h_diag_mean": 0.05721738561987877,
+      "h_diag_min": 0.010662867687642574,
+      "g_diag_mean": 6.79975312167791e-11,
+      "g_diag_min": 8.483332959718926e-12,
+      "count": 262144
+    },
+    "model.layers.13.mlp.down_proj": {
+      "h_diag_mean": 0.019509248435497284,
+      "h_diag_min": 0.004842125345021486,
+      "g_diag_mean": 3.865038497585793e-12,
+      "g_diag_min": 1.3416236437774343e-12,
+      "count": 262144
+    },
+    "model.layers.13.mlp.gate_proj": {
+      "h_diag_mean": 0.009209210984408855,
+      "h_diag_min": 7.614937658217968e-06,
+      "g_diag_mean": 6.654015012597103e-12,
+      "g_diag_min": 2.5880111855641763e-13,
+      "count": 262144
+    },
+    "model.layers.13.mlp.up_proj": {
+      "h_diag_mean": 0.009209210984408855,
+      "h_diag_min": 7.614937658217968e-06,
+      "g_diag_mean": 8.64348870255327e-12,
+      "g_diag_min": 8.37103119027266e-13,
+      "count": 262144
+    },
+    "model.layers.13.self_attn.k_proj": {
+      "h_diag_mean": 0.05115364119410515,
+      "h_diag_min": 0.009808995760977268,
+      "g_diag_mean": 1.3069281767918994e-11,
+      "g_diag_min": 9.99826306816165e-14,
+      "count": 262144
+    },
+    "model.layers.13.self_attn.o_proj": {
+      "h_diag_mean": 0.0663912445306778,
+      "h_diag_min": 0.002779599977657199,
+      "g_diag_mean": 3.767728750520005e-12,
+      "g_diag_min": 1.6180545401797697e-12,
+      "count": 262144
+    },
+    "model.layers.13.self_attn.q_proj": {
+      "h_diag_mean": 0.05115364119410515,
+      "h_diag_min": 0.009808995760977268,
+      "g_diag_mean": 5.698410927151842e-12,
+      "g_diag_min": 5.888310130285068e-14,
+      "count": 262144
+    },
+    "model.layers.13.self_attn.v_proj": {
+      "h_diag_mean": 0.05115364119410515,
+      "h_diag_min": 0.009808995760977268,
+      "g_diag_mean": 5.929090551859417e-11,
+      "g_diag_min": 6.9258756715817604e-12,
+      "count": 262144
+    },
+    "model.layers.14.mlp.down_proj": {
+      "h_diag_mean": 0.024353699758648872,
+      "h_diag_min": 0.003596002236008644,
+      "g_diag_mean": 3.609336354098991e-12,
+      "g_diag_min": 1.1381902365048546e-12,
+      "count": 262144
+    },
+    "model.layers.14.mlp.gate_proj": {
+      "h_diag_mean": 0.009499767795205116,
+      "h_diag_min": 3.8992526242509484e-05,
+      "g_diag_mean": 7.848059008219721e-12,
+      "g_diag_min": 1.3794517015209423e-13,
+      "count": 262144
+    },
+    "model.layers.14.mlp.up_proj": {
+      "h_diag_mean": 0.009499767795205116,
+      "h_diag_min": 3.8992526242509484e-05,
+      "g_diag_mean": 1.005307035534253e-11,
+      "g_diag_min": 1.0523711893237198e-12,
+      "count": 262144
+    },
+    "model.layers.14.self_attn.k_proj": {
+      "h_diag_mean": 0.049463894218206406,
+      "h_diag_min": 0.009618046693503857,
+      "g_diag_mean": 1.5592456145685496e-11,
+      "g_diag_min": 2.1140091088257817e-13,
+      "count": 262144
+    },
+    "model.layers.14.self_attn.o_proj": {
+      "h_diag_mean": 0.0824349895119667,
+      "h_diag_min": 0.01589062809944153,
+      "g_diag_mean": 3.4645274930161785e-12,
+      "g_diag_min": 1.5165846009579376e-12,
+      "count": 262144
+    },
+    "model.layers.14.self_attn.q_proj": {
+      "h_diag_mean": 0.049463894218206406,
+      "h_diag_min": 0.009618046693503857,
+      "g_diag_mean": 6.492187863693655e-12,
+      "g_diag_min": 1.5499891138377048e-13,
+      "count": 262144
+    },
+    "model.layers.14.self_attn.v_proj": {
+      "h_diag_mean": 0.049463894218206406,
+      "h_diag_min": 0.009618046693503857,
+      "g_diag_mean": 5.855921303421496e-11,
+      "g_diag_min": 4.184653058098009e-12,
+      "count": 262144
+    },
+    "model.layers.15.mlp.down_proj": {
+      "h_diag_mean": 0.036935918033123016,
+      "h_diag_min": 0.006502772681415081,
+      "g_diag_mean": 2.7967237900550224e-12,
+      "g_diag_min": 7.955305251355904e-13,
+      "count": 262144
+    },
+    "model.layers.15.mlp.gate_proj": {
+      "h_diag_mean": 0.010678395628929138,
+      "h_diag_min": 0.005391568411141634,
+      "g_diag_mean": 7.68147698226862e-12,
+      "g_diag_min": 2.8453709657524917e-13,
+      "count": 262144
+    },
+    "model.layers.15.mlp.up_proj": {
+      "h_diag_mean": 0.010678395628929138,
+      "h_diag_min": 0.005391568411141634,
+      "g_diag_mean": 9.893545184491703e-12,
+      "g_diag_min": 9.022511470585526e-13,
+      "count": 262144
+    },
+    "model.layers.15.self_attn.k_proj": {
+      "h_diag_mean": 0.05867442116141319,
+      "h_diag_min": 0.014289799146354198,
+      "g_diag_mean": 1.0026581995226103e-11,
+      "g_diag_min": 1.1937651388238546e-13,
+      "count": 262144
+    },
+    "model.layers.15.self_attn.o_proj": {
+      "h_diag_mean": 0.0865841656923294,
+      "h_diag_min": 0.006166495848447084,
+      "g_diag_mean": 2.9192076273637513e-12,
+      "g_diag_min": 9.46597292737772e-13,
+      "count": 262144
+    },
+    "model.layers.15.self_attn.q_proj": {
+      "h_diag_mean": 0.05867442116141319,
+      "h_diag_min": 0.014289799146354198,
+      "g_diag_mean": 5.534875509305426e-12,
+      "g_diag_min": 5.678626785379087e-14,
+      "count": 262144
+    },
+    "model.layers.15.self_attn.v_proj": {
+      "h_diag_mean": 0.05867442116141319,
+      "h_diag_min": 0.014289799146354198,
+      "g_diag_mean": 5.830477073365259e-11,
+      "g_diag_min": 6.469326376684625e-12,
+      "count": 262144
+    },
+    "model.layers.16.mlp.down_proj": {
+      "h_diag_mean": 0.061346083879470825,
+      "h_diag_min": 0.009485715068876743,
+      "g_diag_mean": 2.1091180017751565e-12,
+      "g_diag_min": 5.554819841949166e-13,
+      "count": 262144
+    },
+    "model.layers.16.mlp.gate_proj": {
+      "h_diag_mean": 0.013435116037726402,
+      "h_diag_min": 0.006384934764355421,
+      "g_diag_mean": 7.414673042216435e-12,
+      "g_diag_min": 2.852732156402582e-13,
+      "count": 262144
+    },
+    "model.layers.16.mlp.up_proj": {
+      "h_diag_mean": 0.013435116037726402,
+      "h_diag_min": 0.006384934764355421,
+      "g_diag_mean": 9.260928829357695e-12,
+      "g_diag_min": 1.0851070476186608e-12,
+      "count": 262144
+    },
+    "model.layers.16.self_attn.k_proj": {
+      "h_diag_mean": 0.058314818888902664,
+      "h_diag_min": 0.01285368949174881,
+      "g_diag_mean": 1.090827428384955e-11,
+      "g_diag_min": 2.0540291472900818e-13,
+      "count": 262144
+    },
+    "model.layers.16.self_attn.o_proj": {
+      "h_diag_mean": 0.10866434872150421,
+      "h_diag_min": 0.007597464136779308,
+      "g_diag_mean": 2.4151316797144107e-12,
+      "g_diag_min": 6.921056067664411e-13,
+      "count": 262144
+    },
+    "model.layers.16.self_attn.q_proj": {
+      "h_diag_mean": 0.058314818888902664,
+      "h_diag_min": 0.01285368949174881,
+      "g_diag_mean": 6.6667019127386595e-12,
+      "g_diag_min": 7.692422545300948e-14,
+      "count": 262144
+    },
+    "model.layers.16.self_attn.v_proj": {
+      "h_diag_mean": 0.058314818888902664,
+      "h_diag_min": 0.01285368949174881,
+      "g_diag_mean": 4.14207522447807e-11,
+      "g_diag_min": 1.1746109293553353e-11,
+      "count": 262144
+    },
+    "model.layers.17.mlp.down_proj": {
+      "h_diag_mean": 0.0998840481042862,
+      "h_diag_min": 0.016666825860738754,
+      "g_diag_mean": 1.4793475689237057e-12,
+      "g_diag_min": 4.115792992878675e-13,
+      "count": 262144
+    },
+    "model.layers.17.mlp.gate_proj": {
+      "h_diag_mean": 0.01697668619453907,
+      "h_diag_min": 0.008329051546752453,
+      "g_diag_mean": 6.966622157628111e-12,
+      "g_diag_min": 3.942625306091463e-13,
+      "count": 262144
+    },
+    "model.layers.17.mlp.up_proj": {
+      "h_diag_mean": 0.01697668619453907,
+      "h_diag_min": 0.008329051546752453,
+      "g_diag_mean": 8.877783057303912e-12,
+      "g_diag_min": 6.980130991436628e-13,
+      "count": 262144
+    },
+    "model.layers.17.self_attn.k_proj": {
+      "h_diag_mean": 0.07249144464731216,
+      "h_diag_min": 0.01296665333211422,
+      "g_diag_mean": 1.743753752503352e-11,
+      "g_diag_min": 2.4410280654446614e-13,
+      "count": 262144
+    },
+    "model.layers.17.self_attn.o_proj": {
+      "h_diag_mean": 0.14468078315258026,
+      "h_diag_min": 0.013432702049612999,
+      "g_diag_mean": 1.7473080274332808e-12,
+      "g_diag_min": 4.791860810059168e-13,
+      "count": 262144
+    },
+    "model.layers.17.self_attn.q_proj": {
+      "h_diag_mean": 0.07249144464731216,
+      "h_diag_min": 0.01296665333211422,
+      "g_diag_mean": 9.039390763687649e-12,
+      "g_diag_min": 1.7191573143358896e-13,
+      "count": 262144
+    },
+    "model.layers.17.self_attn.v_proj": {
+      "h_diag_mean": 0.07249144464731216,
+      "h_diag_min": 0.01296665333211422,
+      "g_diag_mean": 3.766117626091692e-11,
+      "g_diag_min": 6.423635061370003e-12,
+      "count": 262144
+    },
+    "model.layers.18.mlp.down_proj": {
+      "h_diag_mean": 0.16781923174858093,
+      "h_diag_min": 0.023378878831863403,
+      "g_diag_mean": 1.0048835678497237e-12,
+      "g_diag_min": 3.318273390437443e-13,
+      "count": 262144
+    },
+    "model.layers.18.mlp.gate_proj": {
+      "h_diag_mean": 0.021556612104177475,
+      "h_diag_min": 0.011005234904587269,
+      "g_diag_mean": 6.174352695786922e-12,
+      "g_diag_min": 6.341791783555373e-13,
+      "count": 262144
+    },
+    "model.layers.18.mlp.up_proj": {
+      "h_diag_mean": 0.021556612104177475,
+      "h_diag_min": 0.011005234904587269,
+      "g_diag_mean": 7.250744275821841e-12,
+      "g_diag_min": 8.625000128166527e-13,
+      "count": 262144
+    },
+    "model.layers.18.self_attn.k_proj": {
+      "h_diag_mean": 0.06944474577903748,
+      "h_diag_min": 0.016429895535111427,
+      "g_diag_mean": 1.0800018865331218e-11,
+      "g_diag_min": 1.3314872750365414e-13,
+      "count": 262144
+    },
+    "model.layers.18.self_attn.o_proj": {
+      "h_diag_mean": 0.14800842106342316,
+      "h_diag_min": 0.012683846056461334,
+      "g_diag_mean": 1.286070425501884e-12,
+      "g_diag_min": 3.594096049421014e-13,
+      "count": 262144
+    },
+    "model.layers.18.self_attn.q_proj": {
+      "h_diag_mean": 0.06944474577903748,
+      "h_diag_min": 0.016429895535111427,
+      "g_diag_mean": 5.7808150627503e-12,
+      "g_diag_min": 9.738870408899925e-14,
+      "count": 262144
+    },
+    "model.layers.18.self_attn.v_proj": {
+      "h_diag_mean": 0.06944474577903748,
+      "h_diag_min": 0.016429895535111427,
+      "g_diag_mean": 3.510958884733739e-11,
+      "g_diag_min": 3.16040422998487e-12,
+      "count": 262144
+    },
+    "model.layers.19.mlp.down_proj": {
+      "h_diag_mean": 0.2726913094520569,
+      "h_diag_min": 0.02843153104186058,
+      "g_diag_mean": 6.756673128979762e-13,
+      "g_diag_min": 2.6046466415977076e-13,
+      "count": 262144
+    },
+    "model.layers.19.mlp.gate_proj": {
+      "h_diag_mean": 0.025503404438495636,
+      "h_diag_min": 0.013992179185152054,
+      "g_diag_mean": 5.346772503911357e-12,
+      "g_diag_min": 8.18635090271691e-13,
+      "count": 262144
+    },
+    "model.layers.19.mlp.up_proj": {
+      "h_diag_mean": 0.025503404438495636,
+      "h_diag_min": 0.013992179185152054,
+      "g_diag_mean": 5.583925682950408e-12,
+      "g_diag_min": 8.763514545116757e-13,
+      "count": 262144
+    },
+    "model.layers.19.self_attn.k_proj": {
+      "h_diag_mean": 0.08112484216690063,
+      "h_diag_min": 0.019538477063179016,
+      "g_diag_mean": 8.345143152899137e-12,
+      "g_diag_min": 7.277824989795206e-14,
+      "count": 262144
+    },
+    "model.layers.19.self_attn.o_proj": {
+      "h_diag_mean": 0.20126207172870636,
+      "h_diag_min": 0.025043422356247902,
+      "g_diag_mean": 8.952748481796946e-13,
+      "g_diag_min": 2.758484087851676e-13,
+      "count": 262144
+    },
+    "model.layers.19.self_attn.q_proj": {
+      "h_diag_mean": 0.08112484216690063,
+      "h_diag_min": 0.019538477063179016,
+      "g_diag_mean": 5.015649787859511e-12,
+      "g_diag_min": 6.226278986744965e-14,
+      "count": 262144
+    },
+    "model.layers.19.self_attn.v_proj": {
+      "h_diag_mean": 0.08112484216690063,
+      "h_diag_min": 0.019538477063179016,
+      "g_diag_mean": 2.3964271539389514e-11,
+      "g_diag_min": 6.955581510065256e-12,
+      "count": 262144
+    },
+    "model.layers.2.mlp.down_proj": {
+      "h_diag_mean": 0.001904074801132083,
+      "h_diag_min": 0.0006576291634701192,
+      "g_diag_mean": 4.555879978829225e-11,
+      "g_diag_min": 2.3002637988822627e-11,
+      "count": 262144
+    },
+    "model.layers.2.mlp.gate_proj": {
+      "h_diag_mean": 0.002627897309139371,
+      "h_diag_min": 1.9254851935102124e-08,
+      "g_diag_mean": 1.912063042619483e-11,
+      "g_diag_min": 2.8007496495618955e-12,
+      "count": 262144
+    },
+    "model.layers.2.mlp.up_proj": {
+      "h_diag_mean": 0.002627897309139371,
+      "h_diag_min": 1.9254851935102124e-08,
+      "g_diag_mean": 2.3838257756647607e-11,
+      "g_diag_min": 1.273317822708675e-11,
+      "count": 262144
+    },
+    "model.layers.2.self_attn.k_proj": {
+      "h_diag_mean": 0.02729686349630356,
+      "h_diag_min": 1.5432570990014938e-06,
+      "g_diag_mean": 8.600738177211298e-12,
+      "g_diag_min": 1.2927258276427406e-13,
+      "count": 262144
+    },
+    "model.layers.2.self_attn.o_proj": {
+      "h_diag_mean": 0.0037746326997876167,
+      "h_diag_min": 8.805515244603157e-05,
+      "g_diag_mean": 6.825440213020784e-11,
+      "g_diag_min": 3.333825923657052e-11,
+      "count": 262144
+    },
+    "model.layers.2.self_attn.q_proj": {
+      "h_diag_mean": 0.02729686349630356,
+      "h_diag_min": 1.5432570990014938e-06,
+      "g_diag_mean": 9.190683804283228e-12,
+      "g_diag_min": 4.040799812810025e-14,
+      "count": 262144
+    },
+    "model.layers.2.self_attn.v_proj": {
+      "h_diag_mean": 0.02729686349630356,
+      "h_diag_min": 1.5432570990014938e-06,
+      "g_diag_mean": 5.01010732900653e-10,
+      "g_diag_min": 1.4076080578906414e-10,
+      "count": 262144
+    },
+    "model.layers.20.mlp.down_proj": {
+      "h_diag_mean": 0.37872639298439026,
+      "h_diag_min": 0.03849542513489723,
+      "g_diag_mean": 4.883433067648379e-13,
+      "g_diag_min": 2.5741041242977047e-13,
+      "count": 262144
+    },
+    "model.layers.20.mlp.gate_proj": {
+      "h_diag_mean": 0.02728797309100628,
+      "h_diag_min": 0.011011636815965176,
+      "g_diag_mean": 4.6556790540830395e-12,
+      "g_diag_min": 7.302069105624698e-13,
+      "count": 262144
+    },
+    "model.layers.20.mlp.up_proj": {
+      "h_diag_mean": 0.02728797309100628,
+      "h_diag_min": 0.011011636815965176,
+      "g_diag_mean": 4.478094110804687e-12,
+      "g_diag_min": 4.764787739711118e-13,
+      "count": 262144
+    },
+    "model.layers.20.self_attn.k_proj": {
+      "h_diag_mean": 0.08521021902561188,
+      "h_diag_min": 0.019196027889847755,
+      "g_diag_mean": 6.687841686697782e-12,
+      "g_diag_min": 7.367119880721112e-14,
+      "count": 262144
+    },
+    "model.layers.20.self_attn.o_proj": {
+      "h_diag_mean": 0.15199072659015656,
+      "h_diag_min": 0.02014821022748947,
+      "g_diag_mean": 6.322485395469923e-13,
+      "g_diag_min": 2.514843801953992e-13,
+      "count": 262144
+    },
+    "model.layers.20.self_attn.q_proj": {
+      "h_diag_mean": 0.08521021902561188,
+      "h_diag_min": 0.019196027889847755,
+      "g_diag_mean": 3.414040317811784e-12,
+      "g_diag_min": 6.904902810547092e-14,
+      "count": 262144
+    },
+    "model.layers.20.self_attn.v_proj": {
+      "h_diag_mean": 0.08521021902561188,
+      "h_diag_min": 0.019196027889847755,
+      "g_diag_mean": 2.3076643027031274e-11,
+      "g_diag_min": 6.561068962435135e-12,
+      "count": 262144
+    },
+    "model.layers.21.mlp.down_proj": {
+      "h_diag_mean": 0.5257524251937866,
+      "h_diag_min": 0.07503607124090195,
+      "g_diag_mean": 3.567131399290213e-13,
+      "g_diag_min": 1.987696303124703e-13,
+      "count": 262144
+    },
+    "model.layers.21.mlp.gate_proj": {
+      "h_diag_mean": 0.029539652168750763,
+      "h_diag_min": 0.006270036567002535,
+      "g_diag_mean": 4.195969960374413e-12,
+      "g_diag_min": 9.576492160032202e-13,
+      "count": 262144
+    },
+    "model.layers.21.mlp.up_proj": {
+      "h_diag_mean": 0.029539652168750763,
+      "h_diag_min": 0.006270036567002535,
+      "g_diag_mean": 3.9956865940937725e-12,
+      "g_diag_min": 6.946036627819563e-13,
+      "count": 262144
+    },
+    "model.layers.21.self_attn.k_proj": {
+      "h_diag_mean": 0.09300325810909271,
+      "h_diag_min": 0.015601357445120811,
+      "g_diag_mean": 6.2168165580744894e-12,
+      "g_diag_min": 9.04413940657281e-14,
+      "count": 262144
+    },
+    "model.layers.21.self_attn.o_proj": {
+      "h_diag_mean": 0.27896320819854736,
+      "h_diag_min": 0.016635144129395485,
+      "g_diag_mean": 4.4085834158616444e-13,
+      "g_diag_min": 2.0756383807898904e-13,
+      "count": 262144
+    },
+    "model.layers.21.self_attn.q_proj": {
+      "h_diag_mean": 0.09300325810909271,
+      "h_diag_min": 0.015601357445120811,
+      "g_diag_mean": 3.246481642543708e-12,
+      "g_diag_min": 7.065845846788987e-14,
+      "count": 262144
+    },
+    "model.layers.21.self_attn.v_proj": {
+      "h_diag_mean": 0.09300325810909271,
+      "h_diag_min": 0.015601357445120811,
+      "g_diag_mean": 1.6304823810542324e-11,
+      "g_diag_min": 1.3329803840583798e-12,
+      "count": 262144
+    },
+    "model.layers.22.mlp.down_proj": {
+      "h_diag_mean": 0.7483212947845459,
+      "h_diag_min": 0.06637578457593918,
+      "g_diag_mean": 2.8654059376978513e-13,
+      "g_diag_min": 1.7330435047105408e-13,
+      "count": 262144
+    },
+    "model.layers.22.mlp.gate_proj": {
+      "h_diag_mean": 0.03727953881025314,
+      "h_diag_min": 0.009030151180922985,
+      "g_diag_mean": 4.48201632058387e-12,
+      "g_diag_min": 1.9835652217969901e-13,
+      "count": 262144
+    },
+    "model.layers.22.mlp.up_proj": {
+      "h_diag_mean": 0.03727953881025314,
+      "h_diag_min": 0.009030151180922985,
+      "g_diag_mean": 4.957581654224663e-12,
+      "g_diag_min": 1.5322161941999646e-13,
+      "count": 262144
+    },
+    "model.layers.22.self_attn.k_proj": {
+      "h_diag_mean": 0.09415386617183685,
+      "h_diag_min": 0.025313718244433403,
+      "g_diag_mean": 5.610031536540383e-12,
+      "g_diag_min": 1.2815727754196538e-13,
+      "count": 262144
+    },
+    "model.layers.22.self_attn.o_proj": {
+      "h_diag_mean": 0.3869778513908386,
+      "h_diag_min": 0.05613669753074646,
+      "g_diag_mean": 3.251301680141927e-13,
+      "g_diag_min": 1.569718205245152e-13,
+      "count": 262144
+    },
+    "model.layers.22.self_attn.q_proj": {
+      "h_diag_mean": 0.09415386617183685,
+      "h_diag_min": 0.025313718244433403,
+      "g_diag_mean": 3.437173072204369e-12,
+      "g_diag_min": 5.696940315325083e-14,
+      "count": 262144
+    },
+    "model.layers.22.self_attn.v_proj": {
+      "h_diag_mean": 0.09415386617183685,
+      "h_diag_min": 0.025313718244433403,
+      "g_diag_mean": 9.194207895024675e-12,
+      "g_diag_min": 4.684322049176848e-13,
+      "count": 262144
+    },
+    "model.layers.23.mlp.down_proj": {
+      "h_diag_mean": 8.470727920532227,
+      "h_diag_min": 0.049444831907749176,
+      "g_diag_mean": 3.7278871396068114e-13,
+      "g_diag_min": 5.74402043941255e-14,
+      "count": 262144
+    },
+    "model.layers.23.mlp.gate_proj": {
+      "h_diag_mean": 0.09274104982614517,
+      "h_diag_min": 0.019796505570411682,
+      "g_diag_mean": 6.6234726037173175e-12,
+      "g_diag_min": 1.038106775021197e-13,
+      "count": 262144
+    },
+    "model.layers.23.mlp.up_proj": {
+      "h_diag_mean": 0.09274104982614517,
+      "h_diag_min": 0.019796505570411682,
+      "g_diag_mean": 1.835083821011274e-11,
+      "g_diag_min": 2.7214870439683236e-14,
+      "count": 262144
+    },
+    "model.layers.23.self_attn.k_proj": {
+      "h_diag_mean": 0.11864587664604187,
+      "h_diag_min": 0.03342651203274727,
+      "g_diag_mean": 5.326703488017781e-12,
+      "g_diag_min": 2.444464444230354e-13,
+      "count": 262144
+    },
+    "model.layers.23.self_attn.o_proj": {
+      "h_diag_mean": 1.3739687204360962,
+      "h_diag_min": 0.04724020138382912,
+      "g_diag_mean": 2.6721702107990186e-13,
+      "g_diag_min": 1.9298202359047112e-14,
+      "count": 262144
+    },
+    "model.layers.23.self_attn.q_proj": {
+      "h_diag_mean": 0.11864587664604187,
+      "h_diag_min": 0.03342651203274727,
+      "g_diag_mean": 3.549165952451694e-12,
+      "g_diag_min": 1.8028990572595965e-13,
+      "count": 262144
+    },
+    "model.layers.23.self_attn.v_proj": {
+      "h_diag_mean": 0.11864587664604187,
+      "h_diag_min": 0.03342651203274727,
+      "g_diag_mean": 4.8371337317554275e-12,
+      "g_diag_min": 8.538904717851625e-13,
+      "count": 262144
+    },
+    "model.layers.3.mlp.down_proj": {
+      "h_diag_mean": 0.0029272055253386497,
+      "h_diag_min": 0.0009498127619735897,
+      "g_diag_mean": 3.1064512073797346e-11,
+      "g_diag_min": 1.421745360330462e-11,
+      "count": 262144
+    },
+    "model.layers.3.mlp.gate_proj": {
+      "h_diag_mean": 0.0033714030869305134,
+      "h_diag_min": 7.84360381658189e-05,
+      "g_diag_mean": 1.803596855198819e-11,
+      "g_diag_min": 2.2672389139721805e-12,
+      "count": 262144
+    },
+    "model.layers.3.mlp.up_proj": {
+      "h_diag_mean": 0.0033714030869305134,
+      "h_diag_min": 7.84360381658189e-05,
+      "g_diag_mean": 2.0543296230801644e-11,
+      "g_diag_min": 7.719535080608075e-12,
+      "count": 262144
+    },
+    "model.layers.3.self_attn.k_proj": {
+      "h_diag_mean": 0.030153829604387283,
+      "h_diag_min": 0.0007262799190357327,
+      "g_diag_mean": 5.789267936567866e-12,
+      "g_diag_min": 9.447014026088552e-14,
+      "count": 262144
+    },
+    "model.layers.3.self_attn.o_proj": {
+      "h_diag_mean": 0.005860066972672939,
+      "h_diag_min": 3.8630703784292564e-05,
+      "g_diag_mean": 4.018876550992978e-11,
+      "g_diag_min": 1.7630780516086908e-11,
+      "count": 262144
+    },
+    "model.layers.3.self_attn.q_proj": {
+      "h_diag_mean": 0.030153829604387283,
+      "h_diag_min": 0.0007262799190357327,
+      "g_diag_mean": 6.826232287759915e-12,
+      "g_diag_min": 7.090232264153618e-14,
+      "count": 262144
+    },
+    "model.layers.3.self_attn.v_proj": {
+      "h_diag_mean": 0.030153829604387283,
+      "h_diag_min": 0.0007262799190357327,
+      "g_diag_mean": 2.643471275209919e-10,
+      "g_diag_min": 1.758287612729781e-11,
+      "count": 262144
+    },
+    "model.layers.4.mlp.down_proj": {
+      "h_diag_mean": 0.004102588631212711,
+      "h_diag_min": 0.0017769995611160994,
+      "g_diag_mean": 2.0668014175106997e-11,
+      "g_diag_min": 8.693947471660746e-12,
+      "count": 262144
+    },
+    "model.layers.4.mlp.gate_proj": {
+      "h_diag_mean": 0.004158357623964548,
+      "h_diag_min": 5.2131163101876155e-05,
+      "g_diag_mean": 1.496072710160945e-11,
+      "g_diag_min": 2.3848629234629604e-12,
+      "count": 262144
+    },
+    "model.layers.4.mlp.up_proj": {
+      "h_diag_mean": 0.004158357623964548,
+      "h_diag_min": 5.2131163101876155e-05,
+      "g_diag_mean": 1.751058326115995e-11,
+      "g_diag_min": 7.834243670457042e-12,
+      "count": 262144
+    },
+    "model.layers.4.self_attn.k_proj": {
+      "h_diag_mean": 0.04059363156557083,
+      "h_diag_min": 0.0005175722762942314,
+      "g_diag_mean": 7.719416252049971e-12,
+      "g_diag_min": 2.1900219810376542e-14,
+      "count": 262144
+    },
+    "model.layers.4.self_attn.o_proj": {
+      "h_diag_mean": 0.0103877242654562,
+      "h_diag_min": 0.00010931457654805854,
+      "g_diag_mean": 2.665914017319082e-11,
+      "g_diag_min": 1.071029376298327e-11,
+      "count": 262144
+    },
+    "model.layers.4.self_attn.q_proj": {
+      "h_diag_mean": 0.04059363156557083,
+      "h_diag_min": 0.0005175722762942314,
+      "g_diag_mean": 8.200137617542236e-12,
+      "g_diag_min": 2.5518500615558104e-14,
+      "count": 262144
+    },
+    "model.layers.4.self_attn.v_proj": {
+      "h_diag_mean": 0.04059363156557083,
+      "h_diag_min": 0.0005175722762942314,
+      "g_diag_mean": 1.635765828345015e-10,
+      "g_diag_min": 2.2070680352759275e-11,
+      "count": 262144
+    },
+    "model.layers.5.mlp.down_proj": {
+      "h_diag_mean": 0.004900198429822922,
+      "h_diag_min": 0.002503258641809225,
+      "g_diag_mean": 1.474373574616994e-11,
+      "g_diag_min": 6.5558574194324315e-12,
+      "count": 262144
+    },
+    "model.layers.5.mlp.gate_proj": {
+      "h_diag_mean": 0.004782260861247778,
+      "h_diag_min": 4.619246283255052e-06,
+      "g_diag_mean": 1.302774381428673e-11,
+      "g_diag_min": 2.569271401534068e-12,
+      "count": 262144
+    },
+    "model.layers.5.mlp.up_proj": {
+      "h_diag_mean": 0.004782260861247778,
+      "h_diag_min": 4.619246283255052e-06,
+      "g_diag_mean": 1.387266863883685e-11,
+      "g_diag_min": 4.853783173996984e-12,
+      "count": 262144
+    },
+    "model.layers.5.self_attn.k_proj": {
+      "h_diag_mean": 0.03607376664876938,
+      "h_diag_min": 0.0012978336308151484,
+      "g_diag_mean": 6.137618625140506e-12,
+      "g_diag_min": 1.527898359048041e-14,
+      "count": 262144
+    },
+    "model.layers.5.self_attn.o_proj": {
+      "h_diag_mean": 0.011058744974434376,
+      "h_diag_min": 0.00025902490597218275,
+      "g_diag_mean": 1.849969483158631e-11,
+      "g_diag_min": 6.777991796297345e-12,
+      "count": 262144
+    },
+    "model.layers.5.self_attn.q_proj": {
+      "h_diag_mean": 0.03607376664876938,
+      "h_diag_min": 0.0012978336308151484,
+      "g_diag_mean": 6.38685241846626e-12,
+      "g_diag_min": 2.9875949804358815e-14,
+      "count": 262144
+    },
+    "model.layers.5.self_attn.v_proj": {
+      "h_diag_mean": 0.03607376664876938,
+      "h_diag_min": 0.0012978336308151484,
+      "g_diag_mean": 1.4756169897101046e-10,
+      "g_diag_min": 3.3560362822093737e-11,
+      "count": 262144
+    },
+    "model.layers.6.mlp.down_proj": {
+      "h_diag_mean": 0.006378006190061569,
+      "h_diag_min": 0.00304731959477067,
+      "g_diag_mean": 1.0780034850887965e-11,
+      "g_diag_min": 4.553711140803385e-12,
+      "count": 262144
+    },
+    "model.layers.6.mlp.gate_proj": {
+      "h_diag_mean": 0.005634800530970097,
+      "h_diag_min": 1.600490213604644e-05,
+      "g_diag_mean": 1.1398150652486283e-11,
+      "g_diag_min": 1.2759099332626533e-12,
+      "count": 262144
+    },
+    "model.layers.6.mlp.up_proj": {
+      "h_diag_mean": 0.005634800530970097,
+      "h_diag_min": 1.600490213604644e-05,
+      "g_diag_mean": 1.1581588119091712e-11,
+      "g_diag_min": 3.794123869249599e-12,
+      "count": 262144
+    },
+    "model.layers.6.self_attn.k_proj": {
+      "h_diag_mean": 0.04296783357858658,
+      "h_diag_min": 3.125175908280653e-06,
+      "g_diag_mean": 6.308039160463075e-12,
+      "g_diag_min": 1.6345525464828842e-13,
+      "count": 262144
+    },
+    "model.layers.6.self_attn.o_proj": {
+      "h_diag_mean": 0.01416038814932108,
+      "h_diag_min": 0.000567113165743649,
+      "g_diag_mean": 1.325051787043341e-11,
+      "g_diag_min": 5.175563970449826e-12,
+      "count": 262144
+    },
+    "model.layers.6.self_attn.q_proj": {
+      "h_diag_mean": 0.04296783357858658,
+      "h_diag_min": 3.125175908280653e-06,
+      "g_diag_mean": 5.5208324890865246e-12,
+      "g_diag_min": 1.4775377102371756e-13,
+      "count": 262144
+    },
+    "model.layers.6.self_attn.v_proj": {
+      "h_diag_mean": 0.04296783357858658,
+      "h_diag_min": 3.125175908280653e-06,
+      "g_diag_mean": 1.0449760501352046e-10,
+      "g_diag_min": 2.1547683776157456e-11,
+      "count": 262144
+    },
+    "model.layers.7.mlp.down_proj": {
+      "h_diag_mean": 0.4889305830001831,
+      "h_diag_min": 0.0039495122618973255,
+      "g_diag_mean": 7.993206790901652e-12,
+      "g_diag_min": 4.157734486559539e-12,
+      "count": 262144
+    },
+    "model.layers.7.mlp.gate_proj": {
+      "h_diag_mean": 0.006865372881293297,
+      "h_diag_min": 5.287849489832297e-06,
+      "g_diag_mean": 9.587002199051842e-12,
+      "g_diag_min": 1.4274374867881412e-12,
+      "count": 262144
+    },
+    "model.layers.7.mlp.up_proj": {
+      "h_diag_mean": 0.006865372881293297,
+      "h_diag_min": 5.287849489832297e-06,
+      "g_diag_mean": 9.818712683185016e-12,
+      "g_diag_min": 1.824109873566071e-12,
+      "count": 262144
+    },
+    "model.layers.7.self_attn.k_proj": {
+      "h_diag_mean": 0.05324925482273102,
+      "h_diag_min": 0.003751940792426467,
+      "g_diag_mean": 6.8584803634974545e-12,
+      "g_diag_min": 1.3435658293391162e-13,
+      "count": 262144
+    },
+    "model.layers.7.self_attn.o_proj": {
+      "h_diag_mean": 0.023549439385533333,
+      "h_diag_min": 0.000488337071146816,
+      "g_diag_mean": 9.769686795668697e-12,
+      "g_diag_min": 3.990166270312345e-12,
+      "count": 262144
+    },
+    "model.layers.7.self_attn.q_proj": {
+      "h_diag_mean": 0.05324925482273102,
+      "h_diag_min": 0.003751940792426467,
+      "g_diag_mean": 6.1740257004117005e-12,
+      "g_diag_min": 6.108489907473424e-14,
+      "count": 262144
+    },
+    "model.layers.7.self_attn.v_proj": {
+      "h_diag_mean": 0.05324925482273102,
+      "h_diag_min": 0.003751940792426467,
+      "g_diag_mean": 8.590277794651158e-11,
+      "g_diag_min": 9.35854171935091e-12,
+      "count": 262144
+    },
+    "model.layers.8.mlp.down_proj": {
+      "h_diag_mean": 0.011948559433221817,
+      "h_diag_min": 0.004629188217222691,
+      "g_diag_mean": 6.36690179744992e-12,
+      "g_diag_min": 4.137929582315181e-12,
+      "count": 262144
+    },
+    "model.layers.8.mlp.gate_proj": {
+      "h_diag_mean": 0.007882373407483101,
+      "h_diag_min": 6.186222378801176e-08,
+      "g_diag_mean": 7.933780368785115e-12,
+      "g_diag_min": 6.072634257427156e-13,
+      "count": 262144
+    },
+    "model.layers.8.mlp.up_proj": {
+      "h_diag_mean": 0.007882373407483101,
+      "h_diag_min": 6.186222378801176e-08,
+      "g_diag_mean": 9.543778961562666e-12,
+      "g_diag_min": 3.1249445305719936e-12,
+      "count": 262144
+    },
+    "model.layers.8.self_attn.k_proj": {
+      "h_diag_mean": 0.04144690930843353,
+      "h_diag_min": 0.008692178875207901,
+      "g_diag_mean": 1.0385491078235276e-11,
+      "g_diag_min": 1.729838467563402e-13,
+      "count": 262144
+    },
+    "model.layers.8.self_attn.o_proj": {
+      "h_diag_mean": 0.03161493316292763,
+      "h_diag_min": 0.0024879812262952328,
+      "g_diag_mean": 7.116579027466319e-12,
+      "g_diag_min": 3.875014892296136e-12,
+      "count": 262144
+    },
+    "model.layers.8.self_attn.q_proj": {
+      "h_diag_mean": 0.04144690930843353,
+      "h_diag_min": 0.008692178875207901,
+      "g_diag_mean": 4.91767303961721e-12,
+      "g_diag_min": 7.596530284155467e-14,
+      "count": 262144
+    },
+    "model.layers.8.self_attn.v_proj": {
+      "h_diag_mean": 0.04144690930843353,
+      "h_diag_min": 0.008692178875207901,
+      "g_diag_mean": 1.6129038382661776e-10,
+      "g_diag_min": 7.436678876870939e-12,
+      "count": 262144
+    },
+    "model.layers.9.mlp.down_proj": {
+      "h_diag_mean": 0.012634972110390663,
+      "h_diag_min": 0.004293330013751984,
+      "g_diag_mean": 5.833450909820126e-12,
+      "g_diag_min": 3.3260360611520046e-12,
+      "count": 262144
+    },
+    "model.layers.9.mlp.gate_proj": {
+      "h_diag_mean": 0.008429290726780891,
+      "h_diag_min": 1.9070773760176962e-06,
+      "g_diag_mean": 8.48459410368596e-12,
+      "g_diag_min": 5.979781014971153e-13,
+      "count": 262144
+    },
+    "model.layers.9.mlp.up_proj": {
+      "h_diag_mean": 0.008429290726780891,
+      "h_diag_min": 1.9070773760176962e-06,
+      "g_diag_mean": 9.316798200986742e-12,
+      "g_diag_min": 3.1082419624239854e-12,
+      "count": 262144
+    },
+    "model.layers.9.self_attn.k_proj": {
+      "h_diag_mean": 0.046636566519737244,
+      "h_diag_min": 0.005602688528597355,
+      "g_diag_mean": 1.4985939572609297e-11,
+      "g_diag_min": 1.9277267770349132e-13,
+      "count": 262144
+    },
+    "model.layers.9.self_attn.o_proj": {
+      "h_diag_mean": 0.04688062146306038,
+      "h_diag_min": 0.002388623310253024,
+      "g_diag_mean": 5.847206399622884e-12,
+      "g_diag_min": 4.021197437531487e-12,
+      "count": 262144
+    },
+    "model.layers.9.self_attn.q_proj": {
+      "h_diag_mean": 0.046636566519737244,
+      "h_diag_min": 0.005602688528597355,
+      "g_diag_mean": 6.252004556422941e-12,
+      "g_diag_min": 5.5597616354513546e-14,
+      "count": 262144
+    },
+    "model.layers.9.self_attn.v_proj": {
+      "h_diag_mean": 0.046636566519737244,
+      "h_diag_min": 0.005602688528597355,
+      "g_diag_mean": 1.3102888218874398e-10,
+      "g_diag_min": 3.0725378838414308e-12,
+      "count": 262144
+    }
+  }
+}

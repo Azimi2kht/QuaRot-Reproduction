@@ -1,0 +1,59 @@
+{
+  "name": "quarot_gptq2d_kfac_w3a16",
+  "method": "gptq2d",
+  "rotate": true,
+  "w_bits": 3,
+  "a_bits": 16,
+  "k_bits": 16,
+  "v_bits": 16,
+  "w_clip": true,
+  "percdamp": 0.01,
+  "seq_update": true,
+  "hessian_dir": "/scratch/project_2022821/quarot_gptq2d/hessians/rot_kfac",
+  "wikitext2_ppl": 10.005867958068848,
+  "wikitext2_kl_32seq": 0.20087537495419383,
+  "quant_seconds": 434.29943057592027,
+  "eval_seconds": 19.251308164093643,
+  "total_seconds": 718.6673619470093,
+  "peak_cuda_allocated_gib": 7.648041725158691,
+  "peak_cuda_reserved_gib": 11.3046875,
+  "evaluation_token_sha256": "d58f0371d9335644a25374dc20e797b22e07c27c4399b136b3132b89f4b48f1d",
+  "two_sided_objective_summary": {
+    "mean_ratio_1d_over_rtn": 0.25406913895355804,
+    "mean_ratio_2d_over_rtn": 0.1584329171760919,
+    "mean_ratio_2d_over_1d": 0.5890985509293637,
+    "layers_2d_better_than_1d": 168,
+    "total_layers": 168
+  },
+  "zero_shot": {
+    "tasks": {
+      "piqa": {
+        "acc_percent": 72.3068552774755,
+        "stderr_percent": 1.044049996933465
+      },
+      "winogrande": {
+        "acc_percent": 60.142067876874506,
+        "stderr_percent": 1.3760357176873712
+      },
+      "hellaswag": {
+        "acc_percent": 47.400916152160924,
+        "stderr_percent": 0.4983035420235522
+      },
+      "arc_easy": {
+        "acc_percent": 71.33838383838383,
+        "stderr_percent": 0.9278551100969203
+      },
+      "arc_challenge": {
+        "acc_percent": 36.94539249146758,
+        "stderr_percent": 1.4104578366491962
+      },
+      "lambada_openai": {
+        "acc_percent": 63.03124393557151,
+        "stderr_percent": 0.6725234475887107
+      }
+    },
+    "mean_accuracy_percent": 58.527476595322305,
+    "seconds": 252.15897336485796
+  },
+  "gpu": "NVIDIA GH200 120GB"
+}

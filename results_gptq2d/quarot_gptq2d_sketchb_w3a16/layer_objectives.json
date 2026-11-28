@@ -1,0 +1,2858 @@
+[
+  {
+    "layer": "model.layers.0.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.81293681728182,
+    "loss_gptq1d": 4.307672989370495,
+    "loss_gptq2d": 0.532434715604001,
+    "ratio_1d_over_rtn": 0.3646572445108277,
+    "ratio_2d_over_rtn": 0.045072171623323325,
+    "ratio_2d_over_1d": 0.12360147042679968,
+    "quant_seconds": 1.1455698281060904
+  },
+  {
+    "layer": "model.layers.0.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 16.08708772706434,
+    "loss_gptq1d": 6.177168754794144,
+    "loss_gptq2d": 3.711672983074623,
+    "ratio_1d_over_rtn": 0.38398303407035544,
+    "ratio_2d_over_rtn": 0.23072373608246305,
+    "ratio_2d_over_1d": 0.6008696104010381,
+    "quant_seconds": 0.7268237131647766
+  },
+  {
+    "layer": "model.layers.0.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 5.805488416304933,
+    "loss_gptq1d": 1.5588709282115998,
+    "loss_gptq2d": 0.48261744303901893,
+    "ratio_1d_over_rtn": 0.2685167580101361,
+    "ratio_2d_over_rtn": 0.08313123865402429,
+    "ratio_2d_over_1d": 0.30959422894151817,
+    "quant_seconds": 0.6656318011227995
+  },
+  {
+    "layer": "model.layers.0.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.007738017739844611,
+    "loss_gptq1d": 0.0003936462804570962,
+    "loss_gptq2d": 0.00014556177080019502,
+    "ratio_1d_over_rtn": 0.05087172111665398,
+    "ratio_2d_over_rtn": 0.01881124800873332,
+    "ratio_2d_over_1d": 0.3697780927363796,
+    "quant_seconds": 0.7109874249435961
+  },
+  {
+    "layer": "model.layers.0.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 47.415047213126414,
+    "loss_gptq1d": 6.356426179254801,
+    "loss_gptq2d": 1.2268057268903692,
+    "ratio_1d_over_rtn": 0.13405926078030106,
+    "ratio_2d_over_rtn": 0.025873763688897888,
+    "ratio_2d_over_1d": 0.1930024344330849,
+    "quant_seconds": 1.90062269102782
+  },
+  {
+    "layer": "model.layers.0.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 36.66577363082493,
+    "loss_gptq1d": 5.071628816933393,
+    "loss_gptq2d": 1.0668528211129893,
+    "ratio_1d_over_rtn": 0.13832051842129067,
+    "ratio_2d_over_rtn": 0.02909669469556987,
+    "ratio_2d_over_1d": 0.21035703905438244,
+    "quant_seconds": 1.8775879100430757
+  },
+  {
+    "layer": "model.layers.0.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.08582197177307396,
+    "loss_gptq1d": 0.03439085017625587,
+    "loss_gptq2d": 0.021670595048393998,
+    "ratio_1d_over_rtn": 0.4007231419384116,
+    "ratio_2d_over_rtn": 0.2525063757063782,
+    "ratio_2d_over_1d": 0.6301267615464711,
+    "quant_seconds": 1.7931881959084421
+  },
+  {
+    "layer": "model.layers.1.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 3.687541065446515,
+    "loss_gptq1d": 0.8855504692389111,
+    "loss_gptq2d": 0.16625746625856092,
+    "ratio_1d_over_rtn": 0.2401466054268014,
+    "ratio_2d_over_rtn": 0.04508626841242491,
+    "ratio_2d_over_1d": 0.18774476671154763,
+    "quant_seconds": 0.7562482028733939
+  },
+  {
+    "layer": "model.layers.1.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 152.8636271476125,
+    "loss_gptq1d": 43.04381334752317,
+    "loss_gptq2d": 3.1606473506458075,
+    "ratio_1d_over_rtn": 0.2815830956696977,
+    "ratio_2d_over_rtn": 0.02067625510150779,
+    "ratio_2d_over_1d": 0.0734286092435088,
+    "quant_seconds": 0.7855796690564603
+  },
+  {
+    "layer": "model.layers.1.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 2.8515873539294407,
+    "loss_gptq1d": 0.705928838931809,
+    "loss_gptq2d": 0.15451928878460058,
+    "ratio_1d_over_rtn": 0.2475564488526191,
+    "ratio_2d_over_rtn": 0.05418711391452748,
+    "ratio_2d_over_1d": 0.21888791088123652,
+    "quant_seconds": 0.8226069959346205
+  },
+  {
+    "layer": "model.layers.1.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.030882335052134894,
+    "loss_gptq1d": 0.005305567066808479,
+    "loss_gptq2d": 0.0024977934425236357,
+    "ratio_1d_over_rtn": 0.1717994140615253,
+    "ratio_2d_over_rtn": 0.0808809773712679,
+    "ratio_2d_over_1d": 0.4707872713832573,
+    "quant_seconds": 0.7649953400250524
+  },
+  {
+    "layer": "model.layers.1.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 34.11213307124005,
+    "loss_gptq1d": 6.002742275686539,
+    "loss_gptq2d": 1.3008131223946304,
+    "ratio_1d_over_rtn": 0.17597088587659893,
+    "ratio_2d_over_rtn": 0.03813344418181067,
+    "ratio_2d_over_1d": 0.21670314377204464,
+    "quant_seconds": 1.7752951141446829
+  },
+  {
+    "layer": "model.layers.1.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 25.14642571028461,
+    "loss_gptq1d": 4.8252486088867,
+    "loss_gptq2d": 1.2376897452996793,
+    "ratio_1d_over_rtn": 0.1918860622371961,
+    "ratio_2d_over_rtn": 0.049219310909600876,
+    "ratio_2d_over_1d": 0.2565027930416302,
+    "quant_seconds": 1.852426575962454
+  },
+  {
+    "layer": "model.layers.1.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 76.66587486104542,
+    "loss_gptq1d": 1.3908746575276865,
+    "loss_gptq2d": 0.08474188937770068,
+    "ratio_1d_over_rtn": 0.01814203072812519,
+    "ratio_2d_over_rtn": 0.0011053404077275943,
+    "ratio_2d_over_1d": 0.06092704969427759,
+    "quant_seconds": 1.8480423351284117
+  },
+  {
+    "layer": "model.layers.2.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 13.449532186313316,
+    "loss_gptq1d": 1.3032204706540218,
+    "loss_gptq2d": 0.24327497452558627,
+    "ratio_1d_over_rtn": 0.09689708553433714,
+    "ratio_2d_over_rtn": 0.01808798783151364,
+    "ratio_2d_over_1d": 0.18667215563572187,
+    "quant_seconds": 0.7620768330525607
+  },
+  {
+    "layer": "model.layers.2.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 695.4889536596745,
+    "loss_gptq1d": 155.72635285807326,
+    "loss_gptq2d": 7.468309084877406,
+    "ratio_1d_over_rtn": 0.22390916784319662,
+    "ratio_2d_over_rtn": 0.010738213807105115,
+    "ratio_2d_over_1d": 0.047957901458617704,
+    "quant_seconds": 0.7849769908934832
+  },
+  {
+    "layer": "model.layers.2.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 5.2276634487983795,
+    "loss_gptq1d": 1.0272275210199129,
+    "loss_gptq2d": 0.21835684274311223,
+    "ratio_1d_over_rtn": 0.19649840336527966,
+    "ratio_2d_over_rtn": 0.04176949126158902,
+    "ratio_2d_over_1d": 0.21256911275732787,
+    "quant_seconds": 0.7380792850162834
+  },
+  {
+    "layer": "model.layers.2.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.02958407325734254,
+    "loss_gptq1d": 0.007560367294444592,
+    "loss_gptq2d": 0.004416435589492578,
+    "ratio_1d_over_rtn": 0.25555531953559396,
+    "ratio_2d_over_rtn": 0.14928422976360947,
+    "ratio_2d_over_1d": 0.5841562211848892,
+    "quant_seconds": 0.7754857188556343
+  },
+  {
+    "layer": "model.layers.2.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 31.116204080881126,
+    "loss_gptq1d": 7.023015221677028,
+    "loss_gptq2d": 1.7726995114493116,
+    "ratio_1d_over_rtn": 0.22570282684295068,
+    "ratio_2d_over_rtn": 0.05697030096735095,
+    "ratio_2d_over_1d": 0.2524128818598813,
+    "quant_seconds": 1.8125968410167843
+  },
+  {
+    "layer": "model.layers.2.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 24.613201240990605,
+    "loss_gptq1d": 5.456604721270799,
+    "loss_gptq2d": 1.6393315530957009,
+    "ratio_1d_over_rtn": 0.2216942309878578,
+    "ratio_2d_over_rtn": 0.06660375206966467,
+    "ratio_2d_over_1d": 0.3004306957961056,
+    "quant_seconds": 1.7308858740143478
+  },
+  {
+    "layer": "model.layers.2.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.12421300787493426,
+    "loss_gptq1d": 0.0678310876898887,
+    "loss_gptq2d": 0.05223702914517109,
+    "ratio_1d_over_rtn": 0.5460868297963242,
+    "ratio_2d_over_rtn": 0.4205439513852424,
+    "ratio_2d_over_1d": 0.770104548286019,
+    "quant_seconds": 1.8755409801378846
+  },
+  {
+    "layer": "model.layers.3.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 7.84670170194255,
+    "loss_gptq1d": 1.3071272528756603,
+    "loss_gptq2d": 0.2637004268042873,
+    "ratio_1d_over_rtn": 0.16658301825747557,
+    "ratio_2d_over_rtn": 0.03360653135813802,
+    "ratio_2d_over_1d": 0.20174043974995573,
+    "quant_seconds": 0.7149848318658769
+  },
+  {
+    "layer": "model.layers.3.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 543.8622014968353,
+    "loss_gptq1d": 140.23446951817508,
+    "loss_gptq2d": 7.43971709101535,
+    "ratio_1d_over_rtn": 0.25784926610493836,
+    "ratio_2d_over_rtn": 0.01367941561399104,
+    "ratio_2d_over_1d": 0.053051985838981804,
+    "quant_seconds": 0.7950657489709556
+  },
+  {
+    "layer": "model.layers.3.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 4.675539721539799,
+    "loss_gptq1d": 1.1789887012499367,
+    "loss_gptq2d": 0.27110257953567096,
+    "ratio_1d_over_rtn": 0.25216098492724587,
+    "ratio_2d_over_rtn": 0.05798316251848429,
+    "ratio_2d_over_1d": 0.22994501919166335,
+    "quant_seconds": 0.7870585990604013
+  },
+  {
+    "layer": "model.layers.3.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.045768763926583515,
+    "loss_gptq1d": 0.009922619858326182,
+    "loss_gptq2d": 0.0055943881695018315,
+    "ratio_1d_over_rtn": 0.21679894773306088,
+    "ratio_2d_over_rtn": 0.12223157650653717,
+    "ratio_2d_over_1d": 0.5638015211081091,
+    "quant_seconds": 0.7011800908949226
+  },
+  {
+    "layer": "model.layers.3.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 30.592655201657323,
+    "loss_gptq1d": 6.9442994681967605,
+    "loss_gptq2d": 1.9285036220416578,
+    "ratio_1d_over_rtn": 0.2269923752097386,
+    "ratio_2d_over_rtn": 0.06303812497900423,
+    "ratio_2d_over_1d": 0.277710319215602,
+    "quant_seconds": 1.9914184641093016
+  },
+  {
+    "layer": "model.layers.3.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 25.527664679300635,
+    "loss_gptq1d": 5.746031837416153,
+    "loss_gptq2d": 1.8327702476025043,
+    "ratio_1d_over_rtn": 0.22509038369167317,
+    "ratio_2d_over_rtn": 0.07179545291852038,
+    "ratio_2d_over_1d": 0.31896277282491625,
+    "quant_seconds": 1.9040488488972187
+  },
+  {
+    "layer": "model.layers.3.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.19495433443089122,
+    "loss_gptq1d": 0.10594290529356722,
+    "loss_gptq2d": 0.0820259911854035,
+    "ratio_1d_over_rtn": 0.5434242106123709,
+    "ratio_2d_over_rtn": 0.42074463963498415,
+    "ratio_2d_over_1d": 0.7742471377211143,
+    "quant_seconds": 1.9263393559958786
+  },
+  {
+    "layer": "model.layers.4.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 14.717879576686352,
+    "loss_gptq1d": 2.503679370230394,
+    "loss_gptq2d": 0.6624665657871096,
+    "ratio_1d_over_rtn": 0.1701114183728145,
+    "ratio_2d_over_rtn": 0.0450110059900531,
+    "ratio_2d_over_1d": 0.26459720588189695,
+    "quant_seconds": 0.6748862632084638
+  },
+  {
+    "layer": "model.layers.4.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 434.20075477508345,
+    "loss_gptq1d": 98.2582353746567,
+    "loss_gptq2d": 3.9530008184928103,
+    "ratio_1d_over_rtn": 0.22629678620792495,
+    "ratio_2d_over_rtn": 0.009104085552639054,
+    "ratio_2d_over_1d": 0.04023073285837158,
+    "quant_seconds": 0.8156051838304847
+  },
+  {
+    "layer": "model.layers.4.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 8.774852400064978,
+    "loss_gptq1d": 2.2587488548644714,
+    "loss_gptq2d": 0.6226816800382774,
+    "ratio_1d_over_rtn": 0.25741160670095664,
+    "ratio_2d_over_rtn": 0.07096206883590046,
+    "ratio_2d_over_1d": 0.2756754823349492,
+    "quant_seconds": 0.8343628288712353
+  },
+  {
+    "layer": "model.layers.4.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.09746817397487678,
+    "loss_gptq1d": 0.02367623887594196,
+    "loss_gptq2d": 0.013239679681186892,
+    "ratio_1d_over_rtn": 0.2429125109294107,
+    "ratio_2d_over_rtn": 0.13583592614138362,
+    "ratio_2d_over_1d": 0.5591969125907102,
+    "quant_seconds": 0.8368364479392767
+  },
+  {
+    "layer": "model.layers.4.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 38.20486074899556,
+    "loss_gptq1d": 7.886325640243069,
+    "loss_gptq2d": 2.3549606121921998,
+    "ratio_1d_over_rtn": 0.2064220490700364,
+    "ratio_2d_over_rtn": 0.06164034015630103,
+    "ratio_2d_over_1d": 0.2986131589818064,
+    "quant_seconds": 1.8908501751720905
+  },
+  {
+    "layer": "model.layers.4.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 26.898302909121135,
+    "loss_gptq1d": 6.161887312666277,
+    "loss_gptq2d": 2.143967470260458,
+    "ratio_1d_over_rtn": 0.22908089530722026,
+    "ratio_2d_over_rtn": 0.07970642153536925,
+    "ratio_2d_over_1d": 0.3479400647027986,
+    "quant_seconds": 1.8947773049585521
+  },
+  {
+    "layer": "model.layers.4.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.27503529523860304,
+    "loss_gptq1d": 0.15582824733605993,
+    "loss_gptq2d": 0.12204749089553965,
+    "ratio_1d_over_rtn": 0.5665754542553286,
+    "ratio_2d_over_rtn": 0.4437521038514677,
+    "ratio_2d_over_1d": 0.7832180171566164,
+    "quant_seconds": 2.0061766610015184
+  },
+  {
+    "layer": "model.layers.5.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 5.800886297000746,
+    "loss_gptq1d": 1.0786206919899715,
+    "loss_gptq2d": 0.26373717851216905,
+    "ratio_1d_over_rtn": 0.18594067126391614,
+    "ratio_2d_over_rtn": 0.045464979833948836,
+    "ratio_2d_over_1d": 0.24451336829594325,
+    "quant_seconds": 0.7013460400048643
+  },
+  {
+    "layer": "model.layers.5.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 372.629656126569,
+    "loss_gptq1d": 91.58965030833244,
+    "loss_gptq2d": 4.432672668905035,
+    "ratio_1d_over_rtn": 0.24579270276121742,
+    "ratio_2d_over_rtn": 0.011895651878548855,
+    "ratio_2d_over_1d": 0.04839709130870837,
+    "quant_seconds": 0.787666172022
+  },
+  {
+    "layer": "model.layers.5.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 4.502728349059549,
+    "loss_gptq1d": 1.115452259452172,
+    "loss_gptq2d": 0.24221414704246885,
+    "ratio_1d_over_rtn": 0.24772808239367766,
+    "ratio_2d_over_rtn": 0.05379275147546005,
+    "ratio_2d_over_1d": 0.21714434211772235,
+    "quant_seconds": 0.7506501381285489
+  },
+  {
+    "layer": "model.layers.5.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.08432418933805455,
+    "loss_gptq1d": 0.024558619028368187,
+    "loss_gptq2d": 0.016051486566171884,
+    "ratio_1d_over_rtn": 0.2912404995666547,
+    "ratio_2d_over_rtn": 0.1903544723308479,
+    "ratio_2d_over_1d": 0.6535989074805252,
+    "quant_seconds": 0.7400919620413333
+  },
+  {
+    "layer": "model.layers.5.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 33.382724792357784,
+    "loss_gptq1d": 7.788675022599604,
+    "loss_gptq2d": 2.427127109528345,
+    "ratio_1d_over_rtn": 0.23331453831421947,
+    "ratio_2d_over_rtn": 0.0727060815024896,
+    "ratio_2d_over_1d": 0.31162259337895054,
+    "quant_seconds": 1.908607869874686
+  },
+  {
+    "layer": "model.layers.5.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 27.986943751761356,
+    "loss_gptq1d": 6.310066587552059,
+    "loss_gptq2d": 2.2648637120159796,
+    "ratio_1d_over_rtn": 0.2254646539301004,
+    "ratio_2d_over_rtn": 0.08092572494177541,
+    "ratio_2d_over_1d": 0.35892865480752645,
+    "quant_seconds": 2.06284549087286
+  },
+  {
+    "layer": "model.layers.5.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.29255744179999427,
+    "loss_gptq1d": 0.17660073485606562,
+    "loss_gptq2d": 0.13950465275234747,
+    "ratio_1d_over_rtn": 0.603644651011127,
+    "ratio_2d_over_rtn": 0.47684533982122823,
+    "ratio_2d_over_1d": 0.7899437840167967,
+    "quant_seconds": 1.8592163170687854
+  },
+  {
+    "layer": "model.layers.6.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 9.363870723286738,
+    "loss_gptq1d": 1.4639036757867951,
+    "loss_gptq2d": 0.38972697053087335,
+    "ratio_1d_over_rtn": 0.15633531464143943,
+    "ratio_2d_over_rtn": 0.041620285248243835,
+    "ratio_2d_over_1d": 0.2662244633830906,
+    "quant_seconds": 0.7385137819219381
+  },
+  {
+    "layer": "model.layers.6.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 315.51064737178865,
+    "loss_gptq1d": 81.79588016341546,
+    "loss_gptq2d": 5.292952069172433,
+    "ratio_1d_over_rtn": 0.2592491912548027,
+    "ratio_2d_over_rtn": 0.016775827102073582,
+    "ratio_2d_over_1d": 0.06470927458201974,
+    "quant_seconds": 0.7706362090539187
+  },
+  {
+    "layer": "model.layers.6.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 5.666313321191106,
+    "loss_gptq1d": 1.3488188423328542,
+    "loss_gptq2d": 0.32030879116994004,
+    "ratio_1d_over_rtn": 0.23804169763936056,
+    "ratio_2d_over_rtn": 0.05652860564064404,
+    "ratio_2d_over_1d": 0.23747354434636225,
+    "quant_seconds": 0.8290477890986949
+  },
+  {
+    "layer": "model.layers.6.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.09550491396758734,
+    "loss_gptq1d": 0.030202888189396482,
+    "loss_gptq2d": 0.01771423207356588,
+    "ratio_1d_over_rtn": 0.31624433691073534,
+    "ratio_2d_over_rtn": 0.18547979719219235,
+    "ratio_2d_over_1d": 0.5865078850235563,
+    "quant_seconds": 0.689457711065188
+  },
+  {
+    "layer": "model.layers.6.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 33.44237176942371,
+    "loss_gptq1d": 8.3251868258852,
+    "loss_gptq2d": 2.4281428967282905,
+    "ratio_1d_over_rtn": 0.24894127974191418,
+    "ratio_2d_over_rtn": 0.07260677901285507,
+    "ratio_2d_over_1d": 0.2916622710710292,
+    "quant_seconds": 1.7820385149680078
+  },
+  {
+    "layer": "model.layers.6.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 28.707673062992164,
+    "loss_gptq1d": 6.612312211446765,
+    "loss_gptq2d": 2.2884991665143595,
+    "ratio_1d_over_rtn": 0.2303325733485127,
+    "ratio_2d_over_rtn": 0.07971733415985309,
+    "ratio_2d_over_1d": 0.34609665928246286,
+    "quant_seconds": 2.065864091971889
+  },
+  {
+    "layer": "model.layers.6.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.37388592030539325,
+    "loss_gptq1d": 0.22402991150712215,
+    "loss_gptq2d": 0.1734054518085592,
+    "ratio_1d_over_rtn": 0.599193228041678,
+    "ratio_2d_over_rtn": 0.4637924093716076,
+    "ratio_2d_over_1d": 0.7740281225931139,
+    "quant_seconds": 1.802030439954251
+  },
+  {
+    "layer": "model.layers.7.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 9.978829941729064,
+    "loss_gptq1d": 1.6520703602267024,
+    "loss_gptq2d": 0.36411479476206343,
+    "ratio_1d_over_rtn": 0.16555752226201811,
+    "ratio_2d_over_rtn": 0.0364887263224542,
+    "ratio_2d_over_1d": 0.22039908440225175,
+    "quant_seconds": 0.7155441830400378
+  },
+  {
+    "layer": "model.layers.7.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 264.64750328647904,
+    "loss_gptq1d": 66.12237522045272,
+    "loss_gptq2d": 2.799192947072731,
+    "ratio_1d_over_rtn": 0.24985074258900422,
+    "ratio_2d_over_rtn": 0.010577061609542655,
+    "ratio_2d_over_1d": 0.04233352080502539,
+    "quant_seconds": 0.8039779078681022
+  },
+  {
+    "layer": "model.layers.7.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 8.901925924979318,
+    "loss_gptq1d": 1.7350775816059363,
+    "loss_gptq2d": 0.3888189598119519,
+    "ratio_1d_over_rtn": 0.1949103594242689,
+    "ratio_2d_over_rtn": 0.043678071811505806,
+    "ratio_2d_over_1d": 0.22409312640191723,
+    "quant_seconds": 0.7387882410548627
+  },
+  {
+    "layer": "model.layers.7.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.17286703921093138,
+    "loss_gptq1d": 0.05672636048089981,
+    "loss_gptq2d": 0.0312851416023192,
+    "ratio_1d_over_rtn": 0.3281502404381591,
+    "ratio_2d_over_rtn": 0.18097806120312643,
+    "ratio_2d_over_1d": 0.5515097626059253,
+    "quant_seconds": 0.6985961380414665
+  },
+  {
+    "layer": "model.layers.7.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 43.84427353220686,
+    "loss_gptq1d": 10.20923814613046,
+    "loss_gptq2d": 2.4493362582584197,
+    "ratio_1d_over_rtn": 0.23285225922676125,
+    "ratio_2d_over_rtn": 0.05586445072374619,
+    "ratio_2d_over_1d": 0.23991371571509237,
+    "quant_seconds": 1.8810453601181507
+  },
+  {
+    "layer": "model.layers.7.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 35.892909959227275,
+    "loss_gptq1d": 7.444733646509389,
+    "loss_gptq2d": 2.3363143686733263,
+    "ratio_1d_over_rtn": 0.2074151595667855,
+    "ratio_2d_over_rtn": 0.0650912498130487,
+    "ratio_2d_over_1d": 0.31382108207037784,
+    "quant_seconds": 2.0293433780316263
+  },
+  {
+    "layer": "model.layers.7.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1960.8086813660068,
+    "loss_gptq1d": 30.75181296344213,
+    "loss_gptq2d": 1.3152258219894102,
+    "ratio_1d_over_rtn": 0.015683229708070616,
+    "ratio_2d_over_rtn": 0.0006707568333862903,
+    "ratio_2d_over_1d": 0.042769049862294475,
+    "quant_seconds": 1.9090383569709957
+  },
+  {
+    "layer": "model.layers.8.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 10.951805438836947,
+    "loss_gptq1d": 1.8245670933687785,
+    "loss_gptq2d": 0.43207005645800856,
+    "ratio_1d_over_rtn": 0.16659966281893177,
+    "ratio_2d_over_rtn": 0.0394519477971929,
+    "ratio_2d_over_1d": 0.2368068886194032,
+    "quant_seconds": 0.8325057439506054
+  },
+  {
+    "layer": "model.layers.8.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 310.19497630333245,
+    "loss_gptq1d": 89.92132838219212,
+    "loss_gptq2d": 3.9871500549048546,
+    "ratio_1d_over_rtn": 0.28988647544781687,
+    "ratio_2d_over_rtn": 0.012853689967583206,
+    "ratio_2d_over_1d": 0.04434042653327243,
+    "quant_seconds": 0.8368564150296152
+  },
+  {
+    "layer": "model.layers.8.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 6.509114151721006,
+    "loss_gptq1d": 1.6593612185276765,
+    "loss_gptq2d": 0.37527222448498354,
+    "ratio_1d_over_rtn": 0.25492888584369694,
+    "ratio_2d_over_rtn": 0.05765334817269441,
+    "ratio_2d_over_1d": 0.22615463124897925,
+    "quant_seconds": 0.8518281120341271
+  },
+  {
+    "layer": "model.layers.8.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.3126137329360421,
+    "loss_gptq1d": 0.10022844594757889,
+    "loss_gptq2d": 0.05586773617670054,
+    "ratio_1d_over_rtn": 0.3206143409191966,
+    "ratio_2d_over_rtn": 0.17871171445987166,
+    "ratio_2d_over_1d": 0.5574039949289473,
+    "quant_seconds": 0.7343799050431699
+  },
+  {
+    "layer": "model.layers.8.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 41.98776331808831,
+    "loss_gptq1d": 11.006908343638033,
+    "loss_gptq2d": 2.6234349886098816,
+    "ratio_1d_over_rtn": 0.26214562229125127,
+    "ratio_2d_over_rtn": 0.06248094161947671,
+    "ratio_2d_over_1d": 0.23834440214324315,
+    "quant_seconds": 1.9496071271132678
+  },
+  {
+    "layer": "model.layers.8.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 27.221936650409763,
+    "loss_gptq1d": 6.550867949537835,
+    "loss_gptq2d": 2.11890350584887,
+    "ratio_1d_over_rtn": 0.24064665323652595,
+    "ratio_2d_over_rtn": 0.07783808819557203,
+    "ratio_2d_over_1d": 0.3234538571332916,
+    "quant_seconds": 2.0308898410294205
+  },
+  {
+    "layer": "model.layers.8.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.7734758426757764,
+    "loss_gptq1d": 0.4223508338013464,
+    "loss_gptq2d": 0.3072134255299696,
+    "ratio_1d_over_rtn": 0.5460426951929853,
+    "ratio_2d_over_rtn": 0.3971855468261166,
+    "ratio_2d_over_1d": 0.7273891772981986,
+    "quant_seconds": 1.7330496220383793
+  },
+  {
+    "layer": "model.layers.9.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 14.92804046508157,
+    "loss_gptq1d": 2.118769927913219,
+    "loss_gptq2d": 0.4595782097633757,
+    "ratio_1d_over_rtn": 0.14193222029838876,
+    "ratio_2d_over_rtn": 0.030786238209789343,
+    "ratio_2d_over_1d": 0.21690802937533443,
+    "quant_seconds": 0.6962654190137982
+  },
+  {
+    "layer": "model.layers.9.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 217.07257899216341,
+    "loss_gptq1d": 54.95283014702129,
+    "loss_gptq2d": 4.0672135868798165,
+    "ratio_1d_over_rtn": 0.25315417729019174,
+    "ratio_2d_over_rtn": 0.018736652993037173,
+    "ratio_2d_over_1d": 0.07401281382593684,
+    "quant_seconds": 0.7908098800107837
+  },
+  {
+    "layer": "model.layers.9.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 7.11337686614497,
+    "loss_gptq1d": 1.6154403589071407,
+    "loss_gptq2d": 0.3393096977893286,
+    "ratio_1d_over_rtn": 0.22709894179733148,
+    "ratio_2d_over_rtn": 0.0477002279190663,
+    "ratio_2d_over_1d": 0.21004161244236497,
+    "quant_seconds": 0.7967888440471143
+  },
+  {
+    "layer": "model.layers.9.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.5356883734141143,
+    "loss_gptq1d": 0.1462774717067966,
+    "loss_gptq2d": 0.0902834669459131,
+    "ratio_1d_over_rtn": 0.273064488546808,
+    "ratio_2d_over_rtn": 0.16853729038490703,
+    "ratio_2d_over_1d": 0.6172069143147365,
+    "quant_seconds": 0.71235440694727
+  },
+  {
+    "layer": "model.layers.9.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 50.71727528873994,
+    "loss_gptq1d": 11.718298187210948,
+    "loss_gptq2d": 2.7031452923332795,
+    "ratio_1d_over_rtn": 0.23105141434545085,
+    "ratio_2d_over_rtn": 0.053298314567254,
+    "ratio_2d_over_1d": 0.23067729197089587,
+    "quant_seconds": 1.917056682985276
+  },
+  {
+    "layer": "model.layers.9.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 27.544334483976378,
+    "loss_gptq1d": 6.702514584797206,
+    "loss_gptq2d": 2.1250365434439593,
+    "ratio_1d_over_rtn": 0.2433355065701922,
+    "ratio_2d_over_rtn": 0.07714967826433333,
+    "ratio_2d_over_1d": 0.3170506407049102,
+    "quant_seconds": 2.0247008760925382
+  },
+  {
+    "layer": "model.layers.9.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.8269666748707128,
+    "loss_gptq1d": 0.43910310100656913,
+    "loss_gptq2d": 0.31495938344413477,
+    "ratio_1d_over_rtn": 0.530980406284471,
+    "ratio_2d_over_rtn": 0.3808610346884597,
+    "ratio_2d_over_1d": 0.7172788867173654,
+    "quant_seconds": 1.7783836480230093
+  },
+  {
+    "layer": "model.layers.10.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 26.111103996553588,
+    "loss_gptq1d": 4.273678464862581,
+    "loss_gptq2d": 0.9077446084225739,
+    "ratio_1d_over_rtn": 0.16367283686766615,
+    "ratio_2d_over_rtn": 0.034764696603498166,
+    "ratio_2d_over_1d": 0.21240358063571874,
+    "quant_seconds": 0.7132196400780231
+  },
+  {
+    "layer": "model.layers.10.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 142.65243908221788,
+    "loss_gptq1d": 37.78377795098818,
+    "loss_gptq2d": 3.1221720559486585,
+    "ratio_1d_over_rtn": 0.2648659791173389,
+    "ratio_2d_over_rtn": 0.021886566230733647,
+    "ratio_2d_over_1d": 0.08263260651167897,
+    "quant_seconds": 0.6985663699451834
+  },
+  {
+    "layer": "model.layers.10.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 19.517097055600694,
+    "loss_gptq1d": 3.2755972343075257,
+    "loss_gptq2d": 0.8034214976386157,
+    "ratio_1d_over_rtn": 0.16783219476625746,
+    "ratio_2d_over_rtn": 0.041165010111381455,
+    "ratio_2d_over_1d": 0.24527481255138567,
+    "quant_seconds": 0.7719826688989997
+  },
+  {
+    "layer": "model.layers.10.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.9139908339386752,
+    "loss_gptq1d": 0.23819942068340788,
+    "loss_gptq2d": 0.14183060419759652,
+    "ratio_1d_over_rtn": 0.26061467121823456,
+    "ratio_2d_over_rtn": 0.15517727194965802,
+    "ratio_2d_over_1d": 0.5954279980642956,
+    "quant_seconds": 0.7178441639989614
+  },
+  {
+    "layer": "model.layers.10.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 47.99000484024058,
+    "loss_gptq1d": 11.44120544578905,
+    "loss_gptq2d": 2.6040163918251507,
+    "ratio_1d_over_rtn": 0.2384080910989067,
+    "ratio_2d_over_rtn": 0.05426164053314766,
+    "ratio_2d_over_1d": 0.22759982802192946,
+    "quant_seconds": 1.8034836719743907
+  },
+  {
+    "layer": "model.layers.10.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 25.13782359987335,
+    "loss_gptq1d": 5.862182932317358,
+    "loss_gptq2d": 1.847725890119286,
+    "ratio_1d_over_rtn": 0.2332016894392915,
+    "ratio_2d_over_rtn": 0.07350381319919021,
+    "ratio_2d_over_1d": 0.3151941710882209,
+    "quant_seconds": 1.7337506981566548
+  },
+  {
+    "layer": "model.layers.10.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.9358663583416508,
+    "loss_gptq1d": 0.4676879937202331,
+    "loss_gptq2d": 0.34421746525938784,
+    "ratio_1d_over_rtn": 0.4997380123257911,
+    "ratio_2d_over_rtn": 0.36780621740623204,
+    "ratio_2d_over_1d": 0.7359980796626902,
+    "quant_seconds": 1.7718548700213432
+  },
+  {
+    "layer": "model.layers.11.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 16.152132508033226,
+    "loss_gptq1d": 2.8094007590704257,
+    "loss_gptq2d": 0.6461947096138382,
+    "ratio_1d_over_rtn": 0.1739337364693595,
+    "ratio_2d_over_rtn": 0.04000677367477358,
+    "ratio_2d_over_1d": 0.23001158077128556,
+    "quant_seconds": 0.7881626959424466
+  },
+  {
+    "layer": "model.layers.11.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 164.7385344000786,
+    "loss_gptq1d": 38.49719232605399,
+    "loss_gptq2d": 2.73037571664993,
+    "ratio_1d_over_rtn": 0.2336866263029934,
+    "ratio_2d_over_rtn": 0.016573995432173926,
+    "ratio_2d_over_1d": 0.0709240220306164,
+    "quant_seconds": 0.8122081169858575
+  },
+  {
+    "layer": "model.layers.11.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 10.447651929685776,
+    "loss_gptq1d": 2.5345964703414543,
+    "loss_gptq2d": 0.5669980612949171,
+    "ratio_1d_over_rtn": 0.24259962787807815,
+    "ratio_2d_over_rtn": 0.05427038200649265,
+    "ratio_2d_over_1d": 0.22370348413628643,
+    "quant_seconds": 0.7965903191361576
+  },
+  {
+    "layer": "model.layers.11.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.0642538722909802,
+    "loss_gptq1d": 0.3047801986241748,
+    "loss_gptq2d": 0.17621898280851994,
+    "ratio_1d_over_rtn": 0.28637922450597775,
+    "ratio_2d_over_rtn": 0.16557983710144256,
+    "ratio_2d_over_1d": 0.5781838308525286,
+    "quant_seconds": 0.6873993079643697
+  },
+  {
+    "layer": "model.layers.11.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 49.858666846852714,
+    "loss_gptq1d": 11.73597872070401,
+    "loss_gptq2d": 2.5295968320572655,
+    "ratio_1d_over_rtn": 0.23538492829646995,
+    "ratio_2d_over_rtn": 0.050735348376386526,
+    "ratio_2d_over_1d": 0.21554204316975123,
+    "quant_seconds": 1.8974080479238182
+  },
+  {
+    "layer": "model.layers.11.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 25.902536494420698,
+    "loss_gptq1d": 5.920483824695758,
+    "loss_gptq2d": 1.7998024025389727,
+    "ratio_1d_over_rtn": 0.22856772447636572,
+    "ratio_2d_over_rtn": 0.06948363543186757,
+    "ratio_2d_over_1d": 0.3039958313933002,
+    "quant_seconds": 1.9133712460752577
+  },
+  {
+    "layer": "model.layers.11.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.8938532290961567,
+    "loss_gptq1d": 0.45069557219025114,
+    "loss_gptq2d": 0.32143750339899857,
+    "ratio_1d_over_rtn": 0.5042165285300629,
+    "ratio_2d_over_rtn": 0.35960881824416363,
+    "ratio_2d_over_1d": 0.7132031535985689,
+    "quant_seconds": 1.9150972641073167
+  },
+  {
+    "layer": "model.layers.12.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 17.882928232708558,
+    "loss_gptq1d": 3.500195670856795,
+    "loss_gptq2d": 1.0375085551166177,
+    "ratio_1d_over_rtn": 0.19572832957271527,
+    "ratio_2d_over_rtn": 0.05801670406633825,
+    "ratio_2d_over_1d": 0.29641444441380366,
+    "quant_seconds": 0.8173920861445367
+  },
+  {
+    "layer": "model.layers.12.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 205.68210620974833,
+    "loss_gptq1d": 51.28917459851742,
+    "loss_gptq2d": 3.6339511467380983,
+    "ratio_1d_over_rtn": 0.24936138365976418,
+    "ratio_2d_over_rtn": 0.017667804038491837,
+    "ratio_2d_over_1d": 0.07085220565906987,
+    "quant_seconds": 0.8166827550157905
+  },
+  {
+    "layer": "model.layers.12.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 13.006114080170853,
+    "loss_gptq1d": 3.3326070907345344,
+    "loss_gptq2d": 0.8613852200997558,
+    "ratio_1d_over_rtn": 0.2562338812493913,
+    "ratio_2d_over_rtn": 0.06622925301055335,
+    "ratio_2d_over_1d": 0.2584718800168847,
+    "quant_seconds": 0.782052407041192
+  },
+  {
+    "layer": "model.layers.12.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.2459674615503986,
+    "loss_gptq1d": 0.36370478656691607,
+    "loss_gptq2d": 0.20092844259060919,
+    "ratio_1d_over_rtn": 0.29190552545757986,
+    "ratio_2d_over_rtn": 0.1612629934497545,
+    "ratio_2d_over_1d": 0.5524492665802226,
+    "quant_seconds": 0.6779336552135646
+  },
+  {
+    "layer": "model.layers.12.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 46.70902756970686,
+    "loss_gptq1d": 11.214717484926194,
+    "loss_gptq2d": 2.3990584030232114,
+    "ratio_1d_over_rtn": 0.24009743016357502,
+    "ratio_2d_over_rtn": 0.05136177154283384,
+    "ratio_2d_over_1d": 0.21392053845741618,
+    "quant_seconds": 1.9055740120820701
+  },
+  {
+    "layer": "model.layers.12.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 24.749529646905124,
+    "loss_gptq1d": 5.675494223431771,
+    "loss_gptq2d": 1.6800498231702083,
+    "ratio_1d_over_rtn": 0.22931725589950674,
+    "ratio_2d_over_rtn": 0.06788209097865805,
+    "ratio_2d_over_1d": 0.29601824211783645,
+    "quant_seconds": 1.835357815027237
+  },
+  {
+    "layer": "model.layers.12.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.9574078274808688,
+    "loss_gptq1d": 0.4847750463755599,
+    "loss_gptq2d": 0.35653885006849617,
+    "ratio_1d_over_rtn": 0.5063412189255856,
+    "ratio_2d_over_rtn": 0.37240018290493937,
+    "ratio_2d_over_1d": 0.7354727780115193,
+    "quant_seconds": 1.8879314840305597
+  },
+  {
+    "layer": "model.layers.13.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 15.105726962716544,
+    "loss_gptq1d": 2.382335202452235,
+    "loss_gptq2d": 0.624837700204383,
+    "ratio_1d_over_rtn": 0.15771072840997563,
+    "ratio_2d_over_rtn": 0.0413642919501052,
+    "ratio_2d_over_1d": 0.2622795060750528,
+    "quant_seconds": 0.6764497151598334
+  },
+  {
+    "layer": "model.layers.13.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 204.66136111066368,
+    "loss_gptq1d": 46.43938100544803,
+    "loss_gptq2d": 3.687272139416133,
+    "ratio_1d_over_rtn": 0.22690839518231048,
+    "ratio_2d_over_rtn": 0.018016454690841063,
+    "ratio_2d_over_1d": 0.07939968319094437,
+    "quant_seconds": 0.8021912099793553
+  },
+  {
+    "layer": "model.layers.13.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.846103610109314,
+    "loss_gptq1d": 2.4866774352739864,
+    "loss_gptq2d": 0.596181273488531,
+    "ratio_1d_over_rtn": 0.2099152191402317,
+    "ratio_2d_over_rtn": 0.05032720404199044,
+    "ratio_2d_over_1d": 0.23975014412065984,
+    "quant_seconds": 0.725336923962459
+  },
+  {
+    "layer": "model.layers.13.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 0.8169853098666353,
+    "loss_gptq1d": 0.2709946104236072,
+    "loss_gptq2d": 0.15477507757995274,
+    "ratio_1d_over_rtn": 0.33170071377151733,
+    "ratio_2d_over_rtn": 0.1894465857718032,
+    "ratio_2d_over_1d": 0.5711371061513547,
+    "quant_seconds": 0.7285414410289377
+  },
+  {
+    "layer": "model.layers.13.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 49.69644064726118,
+    "loss_gptq1d": 11.291178217626323,
+    "loss_gptq2d": 2.3966430951700763,
+    "ratio_1d_over_rtn": 0.22720295599778717,
+    "ratio_2d_over_rtn": 0.048225648838337035,
+    "ratio_2d_over_1d": 0.21225801674343853,
+    "quant_seconds": 1.8188417931087315
+  },
+  {
+    "layer": "model.layers.13.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 26.630594302644496,
+    "loss_gptq1d": 5.944356199408887,
+    "loss_gptq2d": 1.6945203258753345,
+    "ratio_1d_over_rtn": 0.22321530386644786,
+    "ratio_2d_over_rtn": 0.063630586182865,
+    "ratio_2d_over_1d": 0.28506372583188055,
+    "quant_seconds": 1.910475010983646
+  },
+  {
+    "layer": "model.layers.13.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.163468417184095,
+    "loss_gptq1d": 0.566592958198384,
+    "loss_gptq2d": 0.41773307494406,
+    "ratio_1d_over_rtn": 0.4869861096613955,
+    "ratio_2d_over_rtn": 0.35904118132839896,
+    "ratio_2d_over_1d": 0.7372719143427777,
+    "quant_seconds": 1.9471857701428235
+  },
+  {
+    "layer": "model.layers.14.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 16.53261692323388,
+    "loss_gptq1d": 2.7318316034854604,
+    "loss_gptq2d": 0.610390045448598,
+    "ratio_1d_over_rtn": 0.16523891022033657,
+    "ratio_2d_over_rtn": 0.036920352554155836,
+    "ratio_2d_over_1d": 0.22343619008939644,
+    "quant_seconds": 0.6917518379632384
+  },
+  {
+    "layer": "model.layers.14.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 232.11282952038295,
+    "loss_gptq1d": 48.9152625234112,
+    "loss_gptq2d": 3.900737297359949,
+    "ratio_1d_over_rtn": 0.2107391591601606,
+    "ratio_2d_over_rtn": 0.0168053498181039,
+    "ratio_2d_over_1d": 0.07974478917481079,
+    "quant_seconds": 0.778553461888805
+  },
+  {
+    "layer": "model.layers.14.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 10.297191537007766,
+    "loss_gptq1d": 2.4914519413346454,
+    "loss_gptq2d": 0.5397371782686504,
+    "ratio_1d_over_rtn": 0.24195451083729477,
+    "ratio_2d_over_rtn": 0.052415959859428936,
+    "ratio_2d_over_1d": 0.21663559682372147,
+    "quant_seconds": 0.7382361460477114
+  },
+  {
+    "layer": "model.layers.14.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.206792767292704,
+    "loss_gptq1d": 0.38394808481424736,
+    "loss_gptq2d": 0.2060583811869265,
+    "ratio_1d_over_rtn": 0.31815577224214664,
+    "ratio_2d_over_rtn": 0.17074877043652986,
+    "ratio_2d_over_1d": 0.5366829249496498,
+    "quant_seconds": 0.6866733678616583
+  },
+  {
+    "layer": "model.layers.14.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 56.83740845427957,
+    "loss_gptq1d": 11.76078793335872,
+    "loss_gptq2d": 2.3819827829722486,
+    "ratio_1d_over_rtn": 0.20691984826892987,
+    "ratio_2d_over_rtn": 0.041908715540546385,
+    "ratio_2d_over_1d": 0.20253598623404367,
+    "quant_seconds": 1.737650881987065
+  },
+  {
+    "layer": "model.layers.14.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 35.271798951559305,
+    "loss_gptq1d": 6.361253101539845,
+    "loss_gptq2d": 1.6917443295557133,
+    "ratio_1d_over_rtn": 0.18034955093376728,
+    "ratio_2d_over_rtn": 0.047963086086963654,
+    "ratio_2d_over_1d": 0.26594513731047725,
+    "quant_seconds": 1.725245475070551
+  },
+  {
+    "layer": "model.layers.14.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.7278179800472686,
+    "loss_gptq1d": 0.8028011248790503,
+    "loss_gptq2d": 0.571703991046631,
+    "ratio_1d_over_rtn": 0.4646329267027814,
+    "ratio_2d_over_rtn": 0.3308820707092021,
+    "ratio_2d_over_1d": 0.7121365096900727,
+    "quant_seconds": 1.8724006309639663
+  },
+  {
+    "layer": "model.layers.15.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 15.331198803481739,
+    "loss_gptq1d": 2.6261432021697586,
+    "loss_gptq2d": 0.8519575535255108,
+    "ratio_1d_over_rtn": 0.17129405442015125,
+    "ratio_2d_over_rtn": 0.055570184983318456,
+    "ratio_2d_over_1d": 0.32441397438708247,
+    "quant_seconds": 0.7176504069939256
+  },
+  {
+    "layer": "model.layers.15.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 337.1312464367309,
+    "loss_gptq1d": 68.44694285987273,
+    "loss_gptq2d": 5.626804763972146,
+    "ratio_1d_over_rtn": 0.20302758520105937,
+    "ratio_2d_over_rtn": 0.016690249935133565,
+    "ratio_2d_over_1d": 0.0822068090826432,
+    "quant_seconds": 0.8023478470277041
+  },
+  {
+    "layer": "model.layers.15.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 16.737925883288177,
+    "loss_gptq1d": 3.2175243274020042,
+    "loss_gptq2d": 0.8138618011087584,
+    "ratio_1d_over_rtn": 0.19222957192172244,
+    "ratio_2d_over_rtn": 0.048623814371250795,
+    "ratio_2d_over_1d": 0.2529465882130292,
+    "quant_seconds": 0.7314372300170362
+  },
+  {
+    "layer": "model.layers.15.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.2735711593996706,
+    "loss_gptq1d": 0.3386166705924424,
+    "loss_gptq2d": 0.16647516544636898,
+    "ratio_1d_over_rtn": 0.2658796629409053,
+    "ratio_2d_over_rtn": 0.1307152444664664,
+    "ratio_2d_over_1d": 0.49163310582170894,
+    "quant_seconds": 0.6883872558828443
+  },
+  {
+    "layer": "model.layers.15.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 52.187066794864016,
+    "loss_gptq1d": 10.619028912676903,
+    "loss_gptq2d": 2.337155973641342,
+    "ratio_1d_over_rtn": 0.2034800874020759,
+    "ratio_2d_over_rtn": 0.04478419879063509,
+    "ratio_2d_over_1d": 0.22009130899448495,
+    "quant_seconds": 1.8412753660231829
+  },
+  {
+    "layer": "model.layers.15.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 32.092711005681466,
+    "loss_gptq1d": 6.333355748715008,
+    "loss_gptq2d": 1.6987949083849507,
+    "ratio_1d_over_rtn": 0.19734561370006404,
+    "ratio_2d_over_rtn": 0.05293397955953949,
+    "ratio_2d_over_1d": 0.2682298256701629,
+    "quant_seconds": 1.7517858238425106
+  },
+  {
+    "layer": "model.layers.15.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 2.9038374794633977,
+    "loss_gptq1d": 1.2926008334516712,
+    "loss_gptq2d": 0.9535419174159588,
+    "ratio_1d_over_rtn": 0.4451353915614216,
+    "ratio_2d_over_rtn": 0.32837303194811185,
+    "ratio_2d_over_1d": 0.7376924822721079,
+    "quant_seconds": 1.8816629219800234
+  },
+  {
+    "layer": "model.layers.16.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 13.380069533042837,
+    "loss_gptq1d": 2.1216998486971517,
+    "loss_gptq2d": 0.6263149491645895,
+    "ratio_1d_over_rtn": 0.15857166089140973,
+    "ratio_2d_over_rtn": 0.04680954367373573,
+    "ratio_2d_over_1d": 0.29519488798058957,
+    "quant_seconds": 0.7606692921835929
+  },
+  {
+    "layer": "model.layers.16.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 169.36239149501378,
+    "loss_gptq1d": 38.95237053535209,
+    "loss_gptq2d": 3.455677647652105,
+    "ratio_1d_over_rtn": 0.22999421649344678,
+    "ratio_2d_over_rtn": 0.020404043761709897,
+    "ratio_2d_over_1d": 0.08871546455730667,
+    "quant_seconds": 0.7263945869635791
+  },
+  {
+    "layer": "model.layers.16.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 13.587374616493992,
+    "loss_gptq1d": 2.886723395415922,
+    "loss_gptq2d": 0.7254670792877453,
+    "ratio_1d_over_rtn": 0.21245630424524173,
+    "ratio_2d_over_rtn": 0.05339273404643499,
+    "ratio_2d_over_1d": 0.2513116013954705,
+    "quant_seconds": 0.8008393789641559
+  },
+  {
+    "layer": "model.layers.16.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.47955359711515,
+    "loss_gptq1d": 0.43074103937758834,
+    "loss_gptq2d": 0.22170520042022243,
+    "ratio_1d_over_rtn": 0.2911290542076015,
+    "ratio_2d_over_rtn": 0.14984600818280977,
+    "ratio_2d_over_1d": 0.5147064712955648,
+    "quant_seconds": 0.7008503139950335
+  },
+  {
+    "layer": "model.layers.16.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 52.3553047342281,
+    "loss_gptq1d": 11.21966560277439,
+    "loss_gptq2d": 2.656070175313667,
+    "ratio_1d_over_rtn": 0.2142985445262695,
+    "ratio_2d_over_rtn": 0.05073163433575088,
+    "ratio_2d_over_1d": 0.23673345261349643,
+    "quant_seconds": 1.7498958730138838
+  },
+  {
+    "layer": "model.layers.16.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 34.39315534667861,
+    "loss_gptq1d": 7.046483209670718,
+    "loss_gptq2d": 1.9671474305004675,
+    "ratio_1d_over_rtn": 0.20488039374820566,
+    "ratio_2d_over_rtn": 0.05719589873833537,
+    "ratio_2d_over_1d": 0.2791672628696141,
+    "quant_seconds": 1.8782231118530035
+  },
+  {
+    "layer": "model.layers.16.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 5.762474040618985,
+    "loss_gptq1d": 2.4482478786057893,
+    "loss_gptq2d": 1.8480157899776155,
+    "ratio_1d_over_rtn": 0.4248605479778972,
+    "ratio_2d_over_rtn": 0.32069832800133674,
+    "ratio_2d_over_1d": 0.7548319784637209,
+    "quant_seconds": 1.9201177740469575
+  },
+  {
+    "layer": "model.layers.17.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 26.67479839616795,
+    "loss_gptq1d": 3.541147247490949,
+    "loss_gptq2d": 0.8855971815234679,
+    "ratio_1d_over_rtn": 0.13275254024036648,
+    "ratio_2d_over_rtn": 0.03319977037392309,
+    "ratio_2d_over_1d": 0.2500876466379506,
+    "quant_seconds": 0.6535164220258594
+  },
+  {
+    "layer": "model.layers.17.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 166.04185464462992,
+    "loss_gptq1d": 38.47711022117103,
+    "loss_gptq2d": 2.983249924699568,
+    "ratio_1d_over_rtn": 0.231731392687232,
+    "ratio_2d_over_rtn": 0.017966854990173715,
+    "ratio_2d_over_1d": 0.07753310754241913,
+    "quant_seconds": 0.7810502031352371
+  },
+  {
+    "layer": "model.layers.17.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 14.196602781897557,
+    "loss_gptq1d": 3.349780415944859,
+    "loss_gptq2d": 0.7778610919360781,
+    "ratio_1d_over_rtn": 0.23595647968796082,
+    "ratio_2d_over_rtn": 0.0547920586274308,
+    "ratio_2d_over_1d": 0.23221256182449498,
+    "quant_seconds": 0.8267656920943409
+  },
+  {
+    "layer": "model.layers.17.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 2.0006464025463084,
+    "loss_gptq1d": 0.6426248401862718,
+    "loss_gptq2d": 0.34420270756503835,
+    "ratio_1d_over_rtn": 0.3212086050630314,
+    "ratio_2d_over_rtn": 0.17204574837760275,
+    "ratio_2d_over_1d": 0.535619985472811,
+    "quant_seconds": 0.6937388270162046
+  },
+  {
+    "layer": "model.layers.17.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 67.51438277102798,
+    "loss_gptq1d": 11.840608077034329,
+    "loss_gptq2d": 2.9001082283566255,
+    "ratio_1d_over_rtn": 0.17537904652392694,
+    "ratio_2d_over_rtn": 0.04295541348859269,
+    "ratio_2d_over_1d": 0.24492899431251205,
+    "quant_seconds": 1.8585516279563308
+  },
+  {
+    "layer": "model.layers.17.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 38.08965650205374,
+    "loss_gptq1d": 7.592188109715724,
+    "loss_gptq2d": 2.2346442549147367,
+    "ratio_1d_over_rtn": 0.19932414221972214,
+    "ratio_2d_over_rtn": 0.058668007541476455,
+    "ratio_2d_over_1d": 0.29433467962352805,
+    "quant_seconds": 1.855744895990938
+  },
+  {
+    "layer": "model.layers.17.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.13027221102323,
+    "loss_gptq1d": 4.800638449204653,
+    "loss_gptq2d": 3.581649880910007,
+    "ratio_1d_over_rtn": 0.431313660455688,
+    "ratio_2d_over_rtn": 0.3217935566178518,
+    "ratio_2d_over_1d": 0.7460778225245014,
+    "quant_seconds": 1.8115542430896312
+  },
+  {
+    "layer": "model.layers.18.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 15.589403651234058,
+    "loss_gptq1d": 2.6190103060418455,
+    "loss_gptq2d": 0.888474934313803,
+    "ratio_1d_over_rtn": 0.16799939013924528,
+    "ratio_2d_over_rtn": 0.056992233583192345,
+    "ratio_2d_over_1d": 0.33924071709995296,
+    "quant_seconds": 0.691304920008406
+  },
+  {
+    "layer": "model.layers.18.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 158.45186536741488,
+    "loss_gptq1d": 40.12269233116322,
+    "loss_gptq2d": 3.2642188625805195,
+    "ratio_1d_over_rtn": 0.25321691378089844,
+    "ratio_2d_over_rtn": 0.02060069696883351,
+    "ratio_2d_over_1d": 0.0813559278534558,
+    "quant_seconds": 0.7864172728732228
+  },
+  {
+    "layer": "model.layers.18.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.444938282277263,
+    "loss_gptq1d": 2.557680085637526,
+    "loss_gptq2d": 0.6603200802957789,
+    "ratio_1d_over_rtn": 0.22347696619720084,
+    "ratio_2d_over_rtn": 0.05769538148740382,
+    "ratio_2d_over_1d": 0.2581714906425398,
+    "quant_seconds": 0.7834468940272927
+  },
+  {
+    "layer": "model.layers.18.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.6363876114968363,
+    "loss_gptq1d": 0.5470377214456028,
+    "loss_gptq2d": 0.2943242151179909,
+    "ratio_1d_over_rtn": 0.3342959318453997,
+    "ratio_2d_over_rtn": 0.17986216288252554,
+    "ratio_2d_over_1d": 0.5380327600447904,
+    "quant_seconds": 0.7512183908838779
+  },
+  {
+    "layer": "model.layers.18.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 66.09327061498169,
+    "loss_gptq1d": 12.788758705745277,
+    "loss_gptq2d": 3.359522030533542,
+    "ratio_1d_over_rtn": 0.19349562499705356,
+    "ratio_2d_over_rtn": 0.05083001641882771,
+    "ratio_2d_over_1d": 0.26269336280653227,
+    "quant_seconds": 1.8602853580377996
+  },
+  {
+    "layer": "model.layers.18.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 42.91302554238753,
+    "loss_gptq1d": 9.002732062376113,
+    "loss_gptq2d": 2.7623273304705007,
+    "ratio_1d_over_rtn": 0.20979019653330258,
+    "ratio_2d_over_rtn": 0.0643703699647558,
+    "ratio_2d_over_1d": 0.30683211622111,
+    "quant_seconds": 1.881914404919371
+  },
+  {
+    "layer": "model.layers.18.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 21.545621129213544,
+    "loss_gptq1d": 9.150477981068816,
+    "loss_gptq2d": 6.729957875065793,
+    "ratio_1d_over_rtn": 0.4247024453921058,
+    "ratio_2d_over_rtn": 0.31235849895924767,
+    "ratio_2d_over_1d": 0.7354761017937234,
+    "quant_seconds": 1.7819259790703654
+  },
+  {
+    "layer": "model.layers.19.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 13.746103545459976,
+    "loss_gptq1d": 2.6439498255320295,
+    "loss_gptq2d": 0.790826497846164,
+    "ratio_1d_over_rtn": 0.19234176556201382,
+    "ratio_2d_over_rtn": 0.05753095742592132,
+    "ratio_2d_over_1d": 0.29910798238655295,
+    "quant_seconds": 0.7140060120727867
+  },
+  {
+    "layer": "model.layers.19.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 125.44795281655327,
+    "loss_gptq1d": 33.459670599434865,
+    "loss_gptq2d": 2.487500995110408,
+    "ratio_1d_over_rtn": 0.26672153549101,
+    "ratio_2d_over_rtn": 0.0198289484942649,
+    "ratio_2d_over_1d": 0.0743432601261897,
+    "quant_seconds": 0.7488901789765805
+  },
+  {
+    "layer": "model.layers.19.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.558218634768448,
+    "loss_gptq1d": 2.4671936469016433,
+    "loss_gptq2d": 0.7309020275673301,
+    "ratio_1d_over_rtn": 0.2134579492621849,
+    "ratio_2d_over_rtn": 0.06323656357984897,
+    "ratio_2d_over_1d": 0.29624834211340206,
+    "quant_seconds": 0.7274898618925363
+  },
+  {
+    "layer": "model.layers.19.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 2.3717680066098765,
+    "loss_gptq1d": 0.6240013558866228,
+    "loss_gptq2d": 0.30251672260749624,
+    "ratio_1d_over_rtn": 0.263095443630066,
+    "ratio_2d_over_rtn": 0.12754903589407263,
+    "ratio_2d_over_1d": 0.4848013866534958,
+    "quant_seconds": 0.7938540019094944
+  },
+  {
+    "layer": "model.layers.19.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 54.90843814835536,
+    "loss_gptq1d": 11.700369197758006,
+    "loss_gptq2d": 3.2822356106969077,
+    "ratio_1d_over_rtn": 0.21308872720336994,
+    "ratio_2d_over_rtn": 0.05977652472701445,
+    "ratio_2d_over_1d": 0.28052410613896195,
+    "quant_seconds": 1.7542537138797343
+  },
+  {
+    "layer": "model.layers.19.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 47.37143044675591,
+    "loss_gptq1d": 8.856607233901642,
+    "loss_gptq2d": 2.763335167859694,
+    "ratio_1d_over_rtn": 0.186960941444574,
+    "ratio_2d_over_rtn": 0.058333369750478634,
+    "ratio_2d_over_1d": 0.31200832269970147,
+    "quant_seconds": 1.9856830758508295
+  },
+  {
+    "layer": "model.layers.19.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 40.84569102639014,
+    "loss_gptq1d": 17.0406683202943,
+    "loss_gptq2d": 11.75485619080662,
+    "ratio_1d_over_rtn": 0.4171962303021005,
+    "ratio_2d_over_rtn": 0.2877869340786004,
+    "ratio_2d_over_1d": 0.6898119234447729,
+    "quant_seconds": 1.9570081138517708
+  },
+  {
+    "layer": "model.layers.20.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 14.349213609991443,
+    "loss_gptq1d": 2.1991269575607633,
+    "loss_gptq2d": 0.5171828489666284,
+    "ratio_1d_over_rtn": 0.1532576639621211,
+    "ratio_2d_over_rtn": 0.036042591811896285,
+    "ratio_2d_over_1d": 0.23517643999065854,
+    "quant_seconds": 0.7021230589598417
+  },
+  {
+    "layer": "model.layers.20.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 159.06987319360582,
+    "loss_gptq1d": 34.23351920540643,
+    "loss_gptq2d": 2.220514301254319,
+    "ratio_1d_over_rtn": 0.21521057707602753,
+    "ratio_2d_over_rtn": 0.013959364250901897,
+    "ratio_2d_over_1d": 0.0648637461994745,
+    "quant_seconds": 0.720969500951469
+  },
+  {
+    "layer": "model.layers.20.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 7.588280583135392,
+    "loss_gptq1d": 1.5647602440696013,
+    "loss_gptq2d": 0.3578433260510676,
+    "ratio_1d_over_rtn": 0.20620748362247038,
+    "ratio_2d_over_rtn": 0.04715736616887337,
+    "ratio_2d_over_1d": 0.22868891730045166,
+    "quant_seconds": 0.7387311619240791
+  },
+  {
+    "layer": "model.layers.20.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 1.112668862906986,
+    "loss_gptq1d": 0.3585066254078556,
+    "loss_gptq2d": 0.1846805454245462,
+    "ratio_1d_over_rtn": 0.3222042400568417,
+    "ratio_2d_over_rtn": 0.16597979109619843,
+    "ratio_2d_over_1d": 0.5151384446924631,
+    "quant_seconds": 0.7409987370483577
+  },
+  {
+    "layer": "model.layers.20.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 58.00455862707494,
+    "loss_gptq1d": 11.011727638590944,
+    "loss_gptq2d": 3.0628664117509166,
+    "ratio_1d_over_rtn": 0.1898424520284337,
+    "ratio_2d_over_rtn": 0.052803891353485004,
+    "ratio_2d_over_1d": 0.2781458561522177,
+    "quant_seconds": 1.8790022020693868
+  },
+  {
+    "layer": "model.layers.20.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 40.662312501349874,
+    "loss_gptq1d": 8.853287269693194,
+    "loss_gptq2d": 2.6894926695729358,
+    "ratio_1d_over_rtn": 0.21772709728201733,
+    "ratio_2d_over_rtn": 0.06614214746108334,
+    "ratio_2d_over_1d": 0.3037846381399684,
+    "quant_seconds": 1.847933613928035
+  },
+  {
+    "layer": "model.layers.20.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 60.91364374437824,
+    "loss_gptq1d": 24.528364638143024,
+    "loss_gptq2d": 15.887989189627616,
+    "ratio_1d_over_rtn": 0.4026743949364671,
+    "ratio_2d_over_rtn": 0.2608280873214702,
+    "ratio_2d_over_1d": 0.6477394406034259,
+    "quant_seconds": 2.0261668888852
+  },
+  {
+    "layer": "model.layers.21.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 14.6473288919456,
+    "loss_gptq1d": 2.8646287384940092,
+    "loss_gptq2d": 0.6178637271086158,
+    "ratio_1d_over_rtn": 0.19557345640468524,
+    "ratio_2d_over_rtn": 0.04218268953108386,
+    "ratio_2d_over_1d": 0.2156871914346006,
+    "quant_seconds": 0.6557176290079951
+  },
+  {
+    "layer": "model.layers.21.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 144.84819659470946,
+    "loss_gptq1d": 32.0822573231635,
+    "loss_gptq2d": 2.159697205198921,
+    "ratio_1d_over_rtn": 0.22148882814834644,
+    "ratio_2d_over_rtn": 0.014910073138444606,
+    "ratio_2d_over_1d": 0.06731749525740546,
+    "quant_seconds": 0.7830716690514237
+  },
+  {
+    "layer": "model.layers.21.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 9.369984164483684,
+    "loss_gptq1d": 2.1642112418821617,
+    "loss_gptq2d": 0.4236929312707032,
+    "ratio_1d_over_rtn": 0.23097277475510192,
+    "ratio_2d_over_rtn": 0.04521810537062418,
+    "ratio_2d_over_1d": 0.1957724472876445,
+    "quant_seconds": 0.8015921339392662
+  },
+  {
+    "layer": "model.layers.21.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 3.342432867943884,
+    "loss_gptq1d": 0.7855038704780504,
+    "loss_gptq2d": 0.3367820319698759,
+    "ratio_1d_over_rtn": 0.23500961769839745,
+    "ratio_2d_over_rtn": 0.10075955008695484,
+    "ratio_2d_over_1d": 0.4287464958828445,
+    "quant_seconds": 0.704717637039721
+  },
+  {
+    "layer": "model.layers.21.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 58.10930329894368,
+    "loss_gptq1d": 11.835021504647854,
+    "loss_gptq2d": 2.9775920197038594,
+    "ratio_1d_over_rtn": 0.20366827397262896,
+    "ratio_2d_over_rtn": 0.051241227319240405,
+    "ratio_2d_over_1d": 0.25159160197000896,
+    "quant_seconds": 1.8486610560212284
+  },
+  {
+    "layer": "model.layers.21.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 52.39738230733279,
+    "loss_gptq1d": 9.191877087587372,
+    "loss_gptq2d": 2.683353780460985,
+    "ratio_1d_over_rtn": 0.17542626526022098,
+    "ratio_2d_over_rtn": 0.051211599936843814,
+    "ratio_2d_over_1d": 0.29192663858446954,
+    "quant_seconds": 1.8427350199781358
+  },
+  {
+    "layer": "model.layers.21.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 83.76706682061408,
+    "loss_gptq1d": 31.401815359080054,
+    "loss_gptq2d": 19.636432715153646,
+    "ratio_1d_over_rtn": 0.3748706568218101,
+    "ratio_2d_over_rtn": 0.23441709803692629,
+    "ratio_2d_over_1d": 0.62532794650917,
+    "quant_seconds": 1.9930595338810235
+  },
+  {
+    "layer": "model.layers.22.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.1005563734346,
+    "loss_gptq1d": 2.2791550130807994,
+    "loss_gptq2d": 0.5384551399533941,
+    "ratio_1d_over_rtn": 0.20531898910357146,
+    "ratio_2d_over_rtn": 0.04850704071392341,
+    "ratio_2d_over_1d": 0.236252092052988,
+    "quant_seconds": 0.7547132819890976
+  },
+  {
+    "layer": "model.layers.22.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 89.32113385257618,
+    "loss_gptq1d": 21.578764617151894,
+    "loss_gptq2d": 1.910613676641523,
+    "ratio_1d_over_rtn": 0.2415863266219557,
+    "ratio_2d_over_rtn": 0.021390387629818666,
+    "ratio_2d_over_1d": 0.08854138364913025,
+    "quant_seconds": 0.8115653989370912
+  },
+  {
+    "layer": "model.layers.22.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 10.492214350485327,
+    "loss_gptq1d": 1.8694943015920267,
+    "loss_gptq2d": 0.4879226277567902,
+    "ratio_1d_over_rtn": 0.17817919450964625,
+    "ratio_2d_over_rtn": 0.04650330344558972,
+    "ratio_2d_over_1d": 0.26099177052387074,
+    "quant_seconds": 0.8226087498478591
+  },
+  {
+    "layer": "model.layers.22.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 3.7280883854032947,
+    "loss_gptq1d": 1.1714014722927286,
+    "loss_gptq2d": 0.5739315877771227,
+    "ratio_1d_over_rtn": 0.31420968367572905,
+    "ratio_2d_over_rtn": 0.15394795628350863,
+    "ratio_2d_over_1d": 0.4899529336033645,
+    "quant_seconds": 0.7062352190259844
+  },
+  {
+    "layer": "model.layers.22.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 108.58068716502618,
+    "loss_gptq1d": 33.59968753059437,
+    "loss_gptq2d": 13.149026130791366,
+    "ratio_1d_over_rtn": 0.30944441785976123,
+    "ratio_2d_over_rtn": 0.12109912429276526,
+    "ratio_2d_over_1d": 0.3913437027894516,
+    "quant_seconds": 1.863038593903184
+  },
+  {
+    "layer": "model.layers.22.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 106.31198080176493,
+    "loss_gptq1d": 34.56845822175402,
+    "loss_gptq2d": 25.928871419248743,
+    "ratio_1d_over_rtn": 0.32516051305837523,
+    "ratio_2d_over_rtn": 0.2438941615394893,
+    "ratio_2d_over_1d": 0.7500731231030615,
+    "quant_seconds": 1.9145201221108437
+  },
+  {
+    "layer": "model.layers.22.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 299.56867470811454,
+    "loss_gptq1d": 103.44138105524871,
+    "loss_gptq2d": 31.958027686065588,
+    "ratio_1d_over_rtn": 0.34530106045312337,
+    "ratio_2d_over_rtn": 0.10668013842636907,
+    "ratio_2d_over_1d": 0.3089481923003,
+    "quant_seconds": 1.8829749352298677
+  },
+  {
+    "layer": "model.layers.23.self_attn.k_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 11.856445658645573,
+    "loss_gptq1d": 1.8569739785532713,
+    "loss_gptq2d": 0.3915431107644034,
+    "ratio_1d_over_rtn": 0.15662147257421866,
+    "ratio_2d_over_rtn": 0.03302364992318714,
+    "ratio_2d_over_1d": 0.21085007936914996,
+    "quant_seconds": 0.7281743711791933
+  },
+  {
+    "layer": "model.layers.23.self_attn.v_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 87.51896778138345,
+    "loss_gptq1d": 19.89639127714991,
+    "loss_gptq2d": 2.277790449340487,
+    "ratio_1d_over_rtn": 0.2273380477572561,
+    "ratio_2d_over_rtn": 0.026026249018729925,
+    "ratio_2d_over_1d": 0.11448259222547681,
+    "quant_seconds": 0.8230774127878249
+  },
+  {
+    "layer": "model.layers.23.self_attn.q_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 12.410107737327461,
+    "loss_gptq1d": 2.331798916049034,
+    "loss_gptq2d": 0.3469845828661326,
+    "ratio_1d_over_rtn": 0.18789513881780295,
+    "ratio_2d_over_rtn": 0.027959836466404146,
+    "ratio_2d_over_1d": 0.14880553399263868,
+    "quant_seconds": 0.7637721239589155
+  },
+  {
+    "layer": "model.layers.23.self_attn.o_proj",
+    "shape": [
+      2048,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 60.51655225850298,
+    "loss_gptq1d": 8.294087474262561,
+    "loss_gptq2d": 3.016505815257409,
+    "ratio_1d_over_rtn": 0.13705485796404052,
+    "ratio_2d_over_rtn": 0.04984596284289427,
+    "ratio_2d_over_1d": 0.363693513556247,
+    "quant_seconds": 0.7161127349827439
+  },
+  {
+    "layer": "model.layers.23.mlp.up_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 285.0081648852272,
+    "loss_gptq1d": 51.76871573908772,
+    "loss_gptq2d": 5.249970493592487,
+    "ratio_1d_over_rtn": 0.18163941289167973,
+    "ratio_2d_over_rtn": 0.018420421378828395,
+    "ratio_2d_over_1d": 0.10141202884097282,
+    "quant_seconds": 1.9214295321144164
+  },
+  {
+    "layer": "model.layers.23.mlp.gate_proj",
+    "shape": [
+      8192,
+      2048
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 128.11109851602134,
+    "loss_gptq1d": 16.50795157345449,
+    "loss_gptq2d": 3.0314150829664754,
+    "ratio_1d_over_rtn": 0.12885652972049128,
+    "ratio_2d_over_rtn": 0.023662392392860266,
+    "ratio_2d_over_1d": 0.18363363070686028,
+    "quant_seconds": 1.9695429280400276
+  },
+  {
+    "layer": "model.layers.23.mlp.down_proj",
+    "shape": [
+      2048,
+      8192
+    ],
+    "bits": 3,
+    "damp_G": 0.01,
+    "damp_H": 0.01,
+    "loss_rtn": 20859.399268000765,
+    "loss_gptq1d": 716.4130429397275,
+    "loss_gptq2d": 211.56973393121785,
+    "ratio_1d_over_rtn": 0.034344854985288886,
+    "ratio_2d_over_rtn": 0.010142657092516327,
+    "ratio_2d_over_1d": 0.2953180934046973,
+    "quant_seconds": 1.946052412968129
+  }
+]

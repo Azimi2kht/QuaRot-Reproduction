@@ -1,0 +1,30 @@
+{
+  "name": "quarot_gptq2d_kfac_w4a16",
+  "method": "gptq2d",
+  "rotate": true,
+  "w_bits": 4,
+  "a_bits": 16,
+  "k_bits": 16,
+  "v_bits": 16,
+  "w_clip": true,
+  "percdamp": 0.01,
+  "seq_update": true,
+  "hessian_dir": "/scratch/project_2022821/quarot_gptq2d/hessians/rot_kfac",
+  "wikitext2_ppl": 8.603367805480957,
+  "wikitext2_kl_32seq": 0.057385908090509474,
+  "quant_seconds": 450.24144648294896,
+  "eval_seconds": 19.26301834010519,
+  "total_seconds": 487.65263773011975,
+  "peak_cuda_allocated_gib": 5.984758377075195,
+  "peak_cuda_reserved_gib": 6.4453125,
+  "evaluation_token_sha256": "d58f0371d9335644a25374dc20e797b22e07c27c4399b136b3132b89f4b48f1d",
+  "two_sided_objective_summary": {
+    "mean_ratio_1d_over_rtn": 0.26818896815673476,
+    "mean_ratio_2d_over_rtn": 0.16398622122507517,
+    "mean_ratio_2d_over_1d": 0.5806519318620125,
+    "layers_2d_better_than_1d": 168,
+    "total_layers": 168
+  },
+  "zero_shot": null,
+  "gpu": "NVIDIA GH200 120GB"
+}

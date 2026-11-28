@@ -1,0 +1,74 @@
+{
+  "upstream_unittests": {
+    "note": "Already verified in job 3527088: gptq_2d_reference 3/3 OK, test_gptq_2d 8/8 (1 skipped) OK"
+  },
+  "fp64_exactness": {
+    "max_abs_diff_vs_alg1_fp64": 0.0,
+    "max_abs_diff_vs_yaqa_fp64": 0.0
+  },
+  "gptq_1d_limit_equivalence": {
+    "rel_l2_diff_vs_1d_gptq": 0.0002049857866950333,
+    "exact_entry_match_fraction": 0.1623992919921875,
+    "max_abs_diff": 2.8595328330993652e-05
+  },
+  "scaling_benchmark": {
+    "gpu": "NVIDIA GH200 120GB",
+    "records": [
+      {
+        "n": 128,
+        "direct_2d_s": 0.031171247482299803,
+        "gptq_2d_torch_s": 0.03787087917327881,
+        "gptq_2d_triton_s": 0.015182592391967774,
+        "gptq_2d_cudagraph_s": 0.000911679983139038
+      },
+      {
+        "n": 256,
+        "direct_2d_s": 0.07410878372192384,
+        "gptq_2d_torch_s": 0.05574951934814453,
+        "gptq_2d_triton_s": 0.02988070487976074,
+        "gptq_2d_cudagraph_s": 0.0019216320514678954
+      },
+      {
+        "n": 512,
+        "direct_2d_s": 0.15930123138427735,
+        "gptq_2d_torch_s": 0.11998997116088866,
+        "gptq_2d_triton_s": 0.05990326309204102,
+        "gptq_2d_cudagraph_s": 0.004044159889221192
+      },
+      {
+        "n": 1024,
+        "direct_2d_s": 0.2923487091064453,
+        "gptq_2d_torch_s": 0.2606274108886719,
+        "gptq_2d_triton_s": 0.12132012939453125,
+        "gptq_2d_cudagraph_s": 0.009152864456176758
+      },
+      {
+        "n": 2048,
+        "direct_2d_s": null,
+        "gptq_2d_torch_s": 0.4474375762939453,
+        "gptq_2d_triton_s": 0.23684121704101563,
+        "gptq_2d_cudagraph_s": 0.020339040756225585
+      },
+      {
+        "n": 4096,
+        "direct_2d_s": null,
+        "gptq_2d_torch_s": 1.349119873046875,
+        "gptq_2d_triton_s": 0.5276746215820313,
+        "gptq_2d_cudagraph_s": 0.04770544052124023
+      },
+      {
+        "n": 8192,
+        "direct_2d_s": null,
+        "gptq_2d_torch_s": null,
+        "gptq_2d_triton_s": 1.0999696044921874,
+        "gptq_2d_cudagraph_s": 0.14137823486328124
+      }
+    ],
+    "empirical_log_log_slopes": {
+      "direct_2d_ge256": 0.9899868840938489,
+      "gptq_2d_torch_ge512": 1.1252796017076083,
+      "gptq_2d_triton_ge1024": 1.069744686069247,
+      "gptq_2d_cudagraph_ge1024": 1.3077480892383235
+    }
+  }
+}
