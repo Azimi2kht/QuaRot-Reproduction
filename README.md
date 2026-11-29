@@ -1,6 +1,6 @@
-# QuaRot seminar reproduction
+# QuaRot seminar reproduction (+ GPTQ-2D extension)
 
-One model: **SmolLM2-1.7B base**, on RTX 4080 16 GB. See [REPORT.md](REPORT.md) for methodology, results and limitations.
+One model: **SmolLM2-1.7B base**, on RTX 4080 16 GB (seminar baseline on `main`) and CSC Roihu NVIDIA GH200 120 GB (`feat/gptq2d-extension`). See [REPORT.md](REPORT.md) for the seminar baseline, and the [GPTQ-2D extension](#gptq-2d-extension-featgptq2d-extension) section below for the two-sided adaptive rounding experiments.
 
 ## Measured results
 
@@ -103,3 +103,60 @@ These are floating-point simulations of quantization. Perplexity/GPTQ used the e
 The RMSNorm scales are fused into adjacent weights for rotation. Hook plots therefore include this equivalent reparameterization. `isolated_rotation` in `figures/summary.json` quantizes the same normalized tensor before and after the saved orthogonal transform to isolate the geometric effect.
 
 SmolLM2 ties embeddings to the output head. The loader makes an identical copy before independently transforming the two matrices. Quantization settings otherwise follow the paper, adapting KV group size from 128 to this model's 64-element attention heads. Differences from upstream are retained in `references/upstream-changes.patch`.
+
+## GPTQ-2D extension (`feat/gptq2d-extension`)
+
+This branch extends our seminar QuaRot reproduction on `HuggingFaceTB/SmolLM2-1.7B` (`effd688a12921b4cc83e3312b6feb579f70f9c71`) by replacing 1D **GPTQ** with **GPTQ-2D** (`arXiv:2607.27042`, vendored in `gptq2d/` from `IST-DASLab/GPTQ-2D` commit `aa1b428`). Instead of minimizing only the input-side objective $\|(Z - X)B\|_F^2$, GPTQ-2D minimizes the two-sided Kronecker loss $\|A(Z - X)B\|_F^2 = \operatorname{tr}(G(Z-X)H(Z-X)^\top)$ in cubic time $O(mn\max(m, n))$ using two-sided Hessians $(G, H)$ collected directly in the QuaRot-rotated basis (either sampled-logit **K-FAC** over 262,016 tokens or **YAQA Sketch B** over 128 sequences). `main` (`149bda3`) is left untouched.
+
+### Verification and GH200 scaling
+
+Executed on CSC Roihu (`NVIDIA GH200 120GB`, PyTorch `2.13.0+cu130`, Triton `3.7.1`, Transformers `5.16.1`, `lm-eval 0.4.7`):
+
+- Upstream `gptq_2d_reference` (`3/3`) and `test_gptq_2d` (`8/8`, 1 skipped) passed.
+- FP64 max-diff vs. vectorized Algorithm 1 and YAQA is `0.0`; 1D-limit equivalence ($L=I$) vs. QuaRot 1D GPTQ on `256x256` is `2.05e-4` relative $L_2$.
+- An `8192x8192` blocked-Triton sweep runs in `1.100 s` (`141.4 ms` with CUDA graphs); end-to-end 168-layer `SmolLM2-1.7B` quantization takes `~408-458 s` vs. `~263 s` for 1D GPTQ (`1.6-1.7x`).
+
+### Measured results (`SmolLM2-1.7B`)
+
+All perplexity and KL runs use 148 complete WikiText-2 test sequences (2,048 tokens). Six-task zero-shot evaluation uses uniform `acc,none` across PIQA, WinoGrande, HellaSwag, ARC-Easy, ARC-Challenge, and LAMBADA OpenAI (note: the seminar table above used `acc_norm` on four tasks, giving `67.29%` FP16 vs. `64.49%` here).
+
+| Configuration | Precision | Method | WikiText-2 PPL ↓ | Next-Token KL ↓ | 6-Task Mean (`acc,none`) ↑ | 2D/1D Layer Loss (Won) |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| `baseline` | W16A16KV16 | FP16 | 8.1103 | 0.00000 | 64.49% | — |
+| `quarot_gptq_w4a16` | W4A16KV16 | 1D GPTQ | 8.5208 | 0.05195 | — | 1.000 |
+| `quarot_gptq2d_kfac_w4a16` | W4A16KV16 | GPTQ-2D (K-FAC) | 8.6034 | 0.05739 | — | 0.581 (`168/168`) |
+| `quarot_gptq2d_sketchb_w4a16` | W4A16KV16 | GPTQ-2D (Sketch B) | 8.6609 | 0.06634 | — | 0.318 (`168/168`) |
+| `quarot_gptq_w3a16` | W3A16KV16 | 1D GPTQ | 9.9649 | 0.20094 | 58.68% | 1.000 |
+| `quarot_gptq2d_kfac_w3a16` | W3A16KV16 | GPTQ-2D (K-FAC) | 10.0059 | 0.20088 | 58.53% | 0.589 (`168/168`) |
+| `quarot_gptq2d_sketchb_w3a16` | W3A16KV16 | GPTQ-2D (Sketch B) | 10.4042 | 0.24113 | 57.59% | 0.328 (`168/168`) |
+| `quarot_gptq_w4a4kv4` | W4A4KV4 | 1D GPTQ | 11.2695 | 0.32439 | 55.88% | 1.000 |
+| `quarot_gptq2d_kfac_w4a4kv4` | W4A4KV4 | GPTQ-2D (K-FAC) | **11.2556** | **0.32073** | 55.32% | 0.581 (`168/168`) |
+| `quarot_gptq2d_sketchb_w4a4kv4` | W4A4KV4 | GPTQ-2D (Sketch B) | 11.3820 | 0.33655 | 55.41% | 0.318 (`168/168`) |
+| `unrot_gptq_w4a16` | W4A16 (Unrot) | 1D GPTQ | 22.8449 | 0.96240 | — | 1.000 |
+| `unrot_gptq2d_kfac_w4a16` | W4A16 (Unrot) | GPTQ-2D (K-FAC) | 32,825.47 | 8.11819 | — | 0.569 (`168/168`) |
+
+Key takeaways: GPTQ-2D (K-FAC) lowers layerwise two-sided loss on all 168 layers and beats 1D GPTQ on full 4-bit `W4A4KV4` perplexity (`11.2556` vs. `11.2695`) and KL divergence (`0.32073` vs. `0.32439`), as well as `lambada_openai` (`+1.38 pp` at `W4A4KV4`, `+2.83 pp` at `W3A16`). Without Hadamard rotation (`unrot_kfac`), severe Hessian ill-conditioning (`h_min = 5.26e-11` vs. `2.24e-4` rotated) causes bidirectional error feedback to saturate fixed `[-8, 7]` INT4 clipping.
+
+Generated figures live in `results_gptq2d/figures/`:
+- [gptq2d_scaling_cubic_vs_quartic.png](results_gptq2d/figures/gptq2d_scaling_cubic_vs_quartic.png)
+- [gptq2d_layerwise_two_sided_loss.png](results_gptq2d/figures/gptq2d_layerwise_two_sided_loss.png)
+- [gptq2d_ppl_kl_comparison.png](results_gptq2d/figures/gptq2d_ppl_kl_comparison.png)
+- [gptq2d_zero_shot_comparison.png](results_gptq2d/figures/gptq2d_zero_shot_comparison.png)
+
+### Running the GPTQ-2D extension
+
+The new scripts live in `scripts/` and compact JSON outputs + plots are committed under `results_gptq2d/`:
+
+```bash
+# Quick verification & GH200 scaling benchmark (CSC Roihu)
+sbatch scripts/roihu_smoke.sbatch
+
+# Full pipeline: Hessian collection (rot_kfac, rot_sketchb, unrot_kfac) + 14 quant/eval runs + 6-task lm-eval
+sbatch scripts/roihu_full.sbatch
+
+# Regenerate plots from results_gptq2d JSON files
+python scripts/plot_gptq2d_results.py
+```
+
+Key files added on `feat/gptq2d-extension`: `gptq2d/` (vendored solver), `scripts/benchmark_gptq2d_scaling.py`, `scripts/collect_hessians_2d.py`, `scripts/gptq2d_utils.py`, `scripts/run_gptq2d_suite.py`, `scripts/plot_gptq2d_results.py`, `scripts/roihu_smoke.sbatch`, and `scripts/roihu_full.sbatch`.
+
