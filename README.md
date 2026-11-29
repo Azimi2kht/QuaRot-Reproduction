@@ -108,6 +108,14 @@ SmolLM2 ties embeddings to the output head. The loader makes an identical copy b
 
 This branch extends our seminar QuaRot reproduction on `HuggingFaceTB/SmolLM2-1.7B` (`effd688a12921b4cc83e3312b6feb579f70f9c71`) by replacing 1D **GPTQ** with **GPTQ-2D** (`arXiv:2607.27042`, vendored in `gptq2d/` from `IST-DASLab/GPTQ-2D` commit `aa1b428`). Instead of minimizing only the input-side objective $\lVert(Z - X)B\rVert_F^2$, GPTQ-2D minimizes the two-sided Kronecker loss $\lVert A(Z - X)B\rVert_F^2 = \mathrm{tr}(G(Z-X)H(Z-X)^\top)$ in cubic time $O(mn\max(m, n))$ using two-sided Hessians $(G, H)$ collected directly in the QuaRot-rotated basis (either sampled-logit **K-FAC** over 262,016 tokens or **YAQA Sketch B** over 128 sequences). `main` (`149bda3`) is left untouched.
 
+> **Bottom line:** Replacing QuaRot's 1D GPTQ with GPTQ-2D (K-FAC) on `SmolLM2-1.7B` cuts layer-level rounding error on all `168/168` layers (~41%–42% lower) at ~1.5×–1.7× quantization time, but produces only tiny, mixed end-to-end gains on standard per-channel 4-bit/3-bit quantization:
+>
+> - **Where 2D helps:** Full 4-bit `W4A4KV4` WikiText-2 perplexity (`11.26` vs. `11.27`), next-token KL (`0.321` vs. `0.324`), and LAMBADA next-word prediction (`+1.38 pp` at `W4A4KV4`, `+2.83 pp` at `W3A16`).
+> - **Where 1D still edges ahead:** 6-task zero-shot mean accuracy (`55.88%` vs. `55.32%` at `W4A4KV4`; `58.68%` vs. `58.53%` at `W3A16`).
+> - **Two key scientific takeaways:**
+>   1. QuaRot's Hadamard rotation already does most of the work at 4-bit on 1.7B (leaving very little headroom for 2D rounding over 1D GPTQ, unlike 2-bit quantization).
+>   2. Rotation is mandatory for GPTQ-2D: without Hadamard rotation, GPTQ-2D collapses (`32,825` PPL vs. `22.84` for 1D) because ill-conditioned outliers cause two-sided error feedback to cascade into clipping saturation. Also, with 128 calibration sequences, K-FAC generalizes better than Sketch B.
+
 ### Verification and GH200 scaling
 
 Executed on CSC Roihu (`NVIDIA GH200 120GB`, PyTorch `2.13.0+cu130`, Triton `3.7.1`, Transformers `5.16.1`, `lm-eval 0.4.7`):
