@@ -228,12 +228,108 @@ def plot_zero_shot() -> None:
     plt.close(fig)
 
 
+def plot_quarot_vs_gptq2d_direct() -> None:
+    """Head-to-head comparison of QuaRot (1D GPTQ) vs. QuaRot + GPTQ-2D (K-FAC) across 6 tasks."""
+    needed = [
+        "baseline",
+        "quarot_gptq_w4a4kv4",
+        "quarot_gptq2d_kfac_w4a4kv4",
+        "quarot_gptq_w3a16",
+        "quarot_gptq2d_kfac_w3a16",
+    ]
+    zs_map = {}
+    m_map = {}
+    for cfg in needed:
+        zs_p = RES_DIR / cfg / "zero_shot_summary.json"
+        m_p = RES_DIR / cfg / "metrics.json"
+        if not zs_p.exists() or not m_p.exists():
+            return
+        zs_map[cfg] = json.loads(zs_p.read_text(encoding="utf-8"))
+        m_map[cfg] = json.loads(m_p.read_text(encoding="utf-8"))
+
+    task_keys = ["piqa", "winogrande", "hellaswag", "arc_easy", "arc_challenge", "lambada_openai"]
+    task_labels = ["PIQA", "WinoGrande", "HellaSwag", "ARC-Easy", "ARC-Chall.", "LAMBADA", "6-Task Mean"]
+
+    def get_vals(cfg: str) -> list[float]:
+        d = zs_map[cfg]
+        return [d["tasks"][k]["acc_percent"] for k in task_keys] + [d["mean_accuracy_percent"]]
+
+    fp16_v = get_vals("baseline")
+    q4_v = get_vals("quarot_gptq_w4a4kv4")
+    g4_v = get_vals("quarot_gptq2d_kfac_w4a4kv4")
+    q3_v = get_vals("quarot_gptq_w3a16")
+    g3_v = get_vals("quarot_gptq2d_kfac_w3a16")
+
+    fig, (ax1, ax2) = plt.subplots(
+        1, 2, figsize=(15.0, 5.4), gridspec_kw={"width_ratios": [1.45, 1.0]}
+    )
+
+    # Panel (a): Grouped bar chart for W4A4KV4 (FP16 vs QuaRot 1D GPTQ vs QuaRot + GPTQ-2D K-FAC)
+    x = np.arange(len(task_labels))
+    w = 0.26
+    b0 = ax1.bar(x - w, fp16_v, w, label="FP16 Baseline", color="#1e293b")
+    b1 = ax1.bar(x, q4_v, w, label="QuaRot 1D GPTQ (W4A4KV4)", color="#ea580c")
+    b2 = ax1.bar(x + w, g4_v, w, label="QuaRot + GPTQ-2D K-FAC (W4A4KV4)", color="#2563eb")
+    for bars in (b0, b1, b2):
+        for bar in bars:
+            h = bar.get_height()
+            ax1.text(
+                bar.get_x() + bar.get_width() / 2,
+                h + 0.6,
+                f"{h:.1f}",
+                ha="center",
+                va="bottom",
+                fontsize=6.8,
+            )
+    ax1.set_xticks(x)
+    ax1.set_xticklabels(task_labels, fontsize=8.5)
+    ax1.set_ylim(25, 86)
+    ax1.set_ylabel("Zero-Shot Accuracy (%, acc)")
+    ax1.set_title("(a) Full 4-Bit (W4A4KV4): QuaRot vs. QuaRot + GPTQ-2D")
+    ax1.grid(axis="y", linestyle="--", alpha=0.4)
+    ax1.legend(fontsize=8.2, loc="upper right")
+
+    # Panel (b): Diverging delta chart (GPTQ-2D K-FAC minus 1D GPTQ in percentage points)
+    y = np.arange(len(task_labels))[::-1]
+    d4 = [b - a for a, b in zip(q4_v, g4_v)]
+    d3 = [b - a for a, b in zip(q3_v, g3_v)]
+    h_bar = 0.34
+    bars4 = ax2.barh(y + h_bar / 2, d4, h_bar, label="W4A4KV4 (2D - 1D)", color="#2563eb")
+    bars3 = ax2.barh(y - h_bar / 2, d3, h_bar, label="W3A16 (2D - 1D)", color="#0d9488")
+    ax2.axvline(0.0, color="#111827", linewidth=1.0)
+    for bars in (bars4, bars3):
+        for bar in bars:
+            val = bar.get_width()
+            offset = 0.08 if val >= 0 else -0.08
+            ha = "left" if val >= 0 else "right"
+            ax2.text(
+                val + offset,
+                bar.get_y() + bar.get_height() / 2,
+                f"{val:+.2f}",
+                va="center",
+                ha=ha,
+                fontsize=7.3,
+            )
+    ax2.set_yticks(y)
+    ax2.set_yticklabels(task_labels, fontsize=8.5)
+    ax2.set_xlim(-3.2, 3.8)
+    ax2.set_xlabel("Accuracy Change: GPTQ-2D K-FAC minus 1D GPTQ (pp)")
+    ax2.set_title("(b) Accuracy Delta (pp)\nW4A4 PPL: 11.2556 vs 11.2695 | KL: 0.3207 vs 0.3244", fontsize=10.0)
+    ax2.grid(axis="x", linestyle="--", alpha=0.4)
+    ax2.legend(fontsize=8.2, loc="lower right")
+
+    fig.tight_layout()
+    fig.savefig(FIG_DIR / "quarot_vs_gptq2d_direct_comparison.png", dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main() -> None:
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     plot_scaling()
     plot_layerwise_loss()
     plot_ppl_and_kl()
     plot_zero_shot()
+    plot_quarot_vs_gptq2d_direct()
     print("Generated GPTQ-2D figures in", FIG_DIR)
 
 

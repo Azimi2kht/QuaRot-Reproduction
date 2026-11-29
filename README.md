@@ -106,7 +106,7 @@ SmolLM2 ties embeddings to the output head. The loader makes an identical copy b
 
 ## GPTQ-2D extension (`feat/gptq2d-extension`)
 
-This branch extends our seminar QuaRot reproduction on `HuggingFaceTB/SmolLM2-1.7B` (`effd688a12921b4cc83e3312b6feb579f70f9c71`) by replacing 1D **GPTQ** with **GPTQ-2D** (`arXiv:2607.27042`, vendored in `gptq2d/` from `IST-DASLab/GPTQ-2D` commit `aa1b428`). Instead of minimizing only the input-side objective $\|(Z - X)B\|_F^2$, GPTQ-2D minimizes the two-sided Kronecker loss $\|A(Z - X)B\|_F^2 = \operatorname{tr}(G(Z-X)H(Z-X)^\top)$ in cubic time $O(mn\max(m, n))$ using two-sided Hessians $(G, H)$ collected directly in the QuaRot-rotated basis (either sampled-logit **K-FAC** over 262,016 tokens or **YAQA Sketch B** over 128 sequences). `main` (`149bda3`) is left untouched.
+This branch extends our seminar QuaRot reproduction on `HuggingFaceTB/SmolLM2-1.7B` (`effd688a12921b4cc83e3312b6feb579f70f9c71`) by replacing 1D **GPTQ** with **GPTQ-2D** (`arXiv:2607.27042`, vendored in `gptq2d/` from `IST-DASLab/GPTQ-2D` commit `aa1b428`). Instead of minimizing only the input-side objective $\lVert(Z - X)B\rVert_F^2$, GPTQ-2D minimizes the two-sided Kronecker loss $\lVert A(Z - X)B\rVert_F^2 = \mathrm{tr}(G(Z-X)H(Z-X)^\top)$ in cubic time $O(mn\max(m, n))$ using two-sided Hessians $(G, H)$ collected directly in the QuaRot-rotated basis (either sampled-logit **K-FAC** over 262,016 tokens or **YAQA Sketch B** over 128 sequences). `main` (`149bda3`) is left untouched.
 
 ### Verification and GH200 scaling
 
@@ -137,7 +137,26 @@ All perplexity and KL runs use 148 complete WikiText-2 test sequences (2,048 tok
 
 Key takeaways: GPTQ-2D (K-FAC) lowers layerwise two-sided loss on all 168 layers and beats 1D GPTQ on full 4-bit `W4A4KV4` perplexity (`11.2556` vs. `11.2695`) and KL divergence (`0.32073` vs. `0.32439`), as well as `lambada_openai` (`+1.38 pp` at `W4A4KV4`, `+2.83 pp` at `W3A16`). Without Hadamard rotation (`unrot_kfac`), severe Hessian ill-conditioning (`h_min = 5.26e-11` vs. `2.24e-4` rotated) causes bidirectional error feedback to saturate fixed `[-8, 7]` INT4 clipping.
 
+### Direct comparison: QuaRot (1D GPTQ) vs. QuaRot + GPTQ-2D (K-FAC)
+
+In plain terms, adding GPTQ-2D (K-FAC) on top of QuaRot slightly improves next-token prediction under full 4-bit `W4A4KV4` (`-0.0139` PPL, `-0.00366` KL, `+1.38 pp` on LAMBADA) while staying nearly tied on the 6-task zero-shot average (`-0.56 pp` at `W4A4KV4`, `-0.15 pp` at `W3A16`), at `1.6-1.7x` the quantization runtime.
+
+![Direct QuaRot vs. GPTQ-2D Comparison](results_gptq2d/figures/quarot_vs_gptq2d_direct_comparison.png)
+
+| Metric / Task | FP16 | QuaRot 1D (W4A4KV4) | GPTQ-2D (W4A4KV4) | Δ (2D − 1D) | QuaRot 1D (W3A16) | GPTQ-2D (W3A16) | Δ (2D − 1D) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| WikiText-2 PPL ↓ | 8.1103 | 11.2695 | **11.2556** | **-0.0139** | **9.9649** | 10.0059 | +0.0410 |
+| Next-Token KL ↓ | 0.00000 | 0.32439 | **0.32073** | **-0.00366** | 0.20094 | **0.20088** | **-0.00006** |
+| PIQA (`acc`) ↑ | 77.04% | **73.67%** | 71.38% | -2.29 pp | **72.80%** | 72.31% | -0.49 pp |
+| WinoGrande (`acc`) ↑ | 66.46% | **55.41%** | 55.25% | -0.16 pp | **61.64%** | 60.14% | -1.50 pp |
+| HellaSwag (`acc`) ↑ | 53.45% | **47.15%** | 46.82% | -0.33 pp | **47.58%** | 47.40% | -0.18 pp |
+| ARC-Easy (`acc`) ↑ | 77.82% | **69.82%** | 68.98% | -0.84 pp | **72.73%** | 71.34% | -1.39 pp |
+| ARC-Challenge (`acc`) ↑ | 44.54% | **36.86%** | 35.75% | -1.11 pp | **37.12%** | 36.95% | -0.17 pp |
+| LAMBADA OpenAI (`acc`) ↑ | 67.63% | 52.38% | **53.76%** | **+1.38 pp** | 60.20% | **63.03%** | **+2.83 pp** |
+| **6-Task Mean (`acc`)** ↑ | **64.49%** | **55.88%** | 55.32% | -0.56 pp | **58.68%** | 58.53% | -0.15 pp |
+
 Generated figures live in `results_gptq2d/figures/`:
+- [quarot_vs_gptq2d_direct_comparison.png](results_gptq2d/figures/quarot_vs_gptq2d_direct_comparison.png)
 - [gptq2d_scaling_cubic_vs_quartic.png](results_gptq2d/figures/gptq2d_scaling_cubic_vs_quartic.png)
 - [gptq2d_layerwise_two_sided_loss.png](results_gptq2d/figures/gptq2d_layerwise_two_sided_loss.png)
 - [gptq2d_ppl_kl_comparison.png](results_gptq2d/figures/gptq2d_ppl_kl_comparison.png)
